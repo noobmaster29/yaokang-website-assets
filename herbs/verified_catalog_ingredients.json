@@ -1,0 +1,668 @@
+{
+  "scannedProducts": 42,
+  "distinctIngredients": 71,
+  "ranked": [
+    {
+      "zh": "茯苓/雲苓/白茯神",
+      "en": "Poria / Fu Shen",
+      "products": [
+        "人参石斛鸡汤",
+        "貝母鱷魚肉湯",
+        "合歡花安睡茶",
+        "安神養心湯",
+        "健脾益氣湯",
+        "西洋蔘活力補氣飲",
+        "紅蔘理氣健脾茶",
+        "紅參玫瑰花茶",
+        "槐花火麻仁茶",
+        "鹿尾巴壯腰補腎湯",
+        "南棗八珍湯",
+        "金銀花土茯苓湯",
+        "虎乳靈芝湯",
+        "祛濕茶",
+        "天麻補腦湯",
+        "太子蔘開胃湯"
+      ]
+    },
+    {
+      "zh": "甘草",
+      "en": "Licorice Root (Gan Cao)",
+      "products": [
+        "健脾益氣湯",
+        "將軍止咳茶",
+        "西洋蔘活力補氣飲",
+        "補血聖藥當歸飲",
+        "玫瑰寧心茶",
+        "杜仲桑寄生湯",
+        "鹿茸八寶養生湯",
+        "南棗八珍湯",
+        "金銀花土茯苓湯",
+        "巴戟補腎湯",
+        "美貴富靚湯",
+        "太子蔘開胃湯",
+        "桂花酸梅湯"
+      ]
+    },
+    {
+      "zh": "花旗蔘/西洋蔘",
+      "en": "American Ginseng",
+      "products": [
+        "貝母鱷魚肉湯",
+        "西洋蔘潤喉茶",
+        "花旗参片",
+        "西洋蔘活力補氣飲",
+        "西洋蔘杞子護肝茶",
+        "花旗参片-小",
+        "花旗参片-大",
+        "西洋參石斛茶",
+        "花旗box",
+        "玫瑰寧心茶",
+        "蟲草花西洋蔘鴨湯"
+      ]
+    },
+    {
+      "zh": "枸杞子",
+      "en": "Goji Berries (Gou Qi Zi)",
+      "products": [
+        "貝母鱷魚肉湯",
+        "西洋蔘活力補氣飲",
+        "西洋蔘杞子護肝茶",
+        "杞子明目茶",
+        "杜仲桑寄生湯",
+        "鹿茸八寶養生湯",
+        "巴戟補腎湯",
+        "桑寄生蓮子湯",
+        "天麻補腦湯",
+        "雪梨雪耳湯"
+      ]
+    },
+    {
+      "zh": "淮山/山藥",
+      "en": "Chinese Yam (Huai Shan)",
+      "products": [
+        "人参石斛鸡汤",
+        "貝母鱷魚肉湯",
+        "健脾益氣湯",
+        "西洋參石斛茶",
+        "鹿尾巴壯腰補腎湯",
+        "天麻補腦湯",
+        "太子蔘開胃湯",
+        "清補涼",
+        "蟲草花西洋蔘鴨湯"
+      ]
+    },
+    {
+      "zh": "白芍",
+      "en": "White Peony Root (Bai Shao)",
+      "products": [
+        "合歡花安睡茶",
+        "安神養心湯",
+        "補血聖藥當歸飲",
+        "紅參玫瑰花茶",
+        "玫瑰寧心茶",
+        "鹿尾巴壯腰補腎湯",
+        "南棗八珍湯",
+        "桑寄生蓮子湯",
+        "美貴富靚湯"
+      ]
+    },
+    {
+      "zh": "甜菊葉",
+      "en": "Stevia Leaf",
+      "products": [
+        "西洋蔘潤喉茶",
+        "合歡花安睡茶",
+        "西洋蔘杞子護肝茶",
+        "紅蔘理氣健脾茶",
+        "杞子明目茶",
+        "紅參玫瑰花茶",
+        "槐花火麻仁茶",
+        "玫瑰寧心茶"
+      ]
+    },
+    {
+      "zh": "百合",
+      "en": "Lily Bulb (Bai He)",
+      "products": [
+        "貝母鱷魚肉湯",
+        "安神養心湯",
+        "貝母海星湯",
+        "玫瑰寧心茶",
+        "虎乳靈芝湯",
+        "雪梨雪耳湯",
+        "清補涼",
+        "蟲草花西洋蔘鴨湯"
+      ]
+    },
+    {
+      "zh": "紅棗",
+      "en": "Red Dates (Hong Zao)",
+      "products": [
+        "健脾益氣湯",
+        "補血聖藥當歸飲",
+        "杞子明目茶",
+        "槐花火麻仁茶",
+        "杜仲桑寄生湯",
+        "南棗八珍湯",
+        "桑寄生蓮子湯",
+        "強筋壯骨鹿筋湯"
+      ]
+    },
+    {
+      "zh": "桂圓/圓肉/龍眼肉",
+      "en": "Dried Longan",
+      "products": [
+        "人参石斛鸡汤",
+        "安神養心湯",
+        "西洋蔘活力補氣飲",
+        "鹿尾巴壯腰補腎湯",
+        "鹿茸八寶養生湯",
+        "天麻補腦湯",
+        "蟲草花西洋蔘鴨湯"
+      ]
+    },
+    {
+      "zh": "白朮",
+      "en": "Atractylodes (Bai Zhu)",
+      "products": [
+        "貝母鱷魚肉湯",
+        "健脾益氣湯",
+        "西洋蔘活力補氣飲",
+        "南棗八珍湯",
+        "金銀花土茯苓湯",
+        "太子蔘開胃湯"
+      ]
+    },
+    {
+      "zh": "麥冬",
+      "en": "Ophiopogon Root (Mai Dong)",
+      "products": [
+        "西洋蔘潤喉茶",
+        "安神養心湯",
+        "西洋蔘杞子護肝茶",
+        "玫瑰寧心茶",
+        "鹿茸八寶養生湯",
+        "蟲草花西洋蔘鴨湯"
+      ]
+    },
+    {
+      "zh": "黨參",
+      "en": "Codonopsis Root (Dang Shen)",
+      "products": [
+        "安神養心湯",
+        "健脾益氣湯",
+        "南棗八珍湯",
+        "巴戟補腎湯",
+        "天麻補腦湯",
+        "強筋壯骨鹿筋湯"
+      ]
+    },
+    {
+      "zh": "薏米/生熟薏米",
+      "en": "Job's Tears / Coix Seed",
+      "products": [
+        "紅蔘理氣健脾茶",
+        "紅參玫瑰花茶",
+        "金銀花土茯苓湯",
+        "祛濕茶",
+        "蟲草花西洋蔘鴨湯"
+      ]
+    },
+    {
+      "zh": "南北杏/杏仁",
+      "en": "Apricot Kernels (Nan Bei Xing)",
+      "products": [
+        "貝母鱷魚肉湯",
+        "貝母海星湯",
+        "虎乳靈芝湯",
+        "雪梨雪耳湯"
+      ]
+    },
+    {
+      "zh": "川芎",
+      "en": "Szechuan Lovage (Chuan Xiong)",
+      "products": [
+        "補血聖藥當歸飲",
+        "南棗八珍湯",
+        "天麻補腦湯",
+        "強筋壯骨鹿筋湯"
+      ]
+    },
+    {
+      "zh": "槐花",
+      "en": "Sophora Flower (Huai Hua)",
+      "products": [
+        "五花茶",
+        "羅漢果五花茶",
+        "紅參玫瑰花茶",
+        "槐花火麻仁茶"
+      ]
+    },
+    {
+      "zh": "蓮子",
+      "en": "Lotus Seeds",
+      "products": [
+        "人参石斛鸡汤",
+        "鹿尾巴壯腰補腎湯",
+        "桑寄生蓮子湯",
+        "清補涼"
+      ]
+    },
+    {
+      "zh": "鐵皮石斛",
+      "en": "Dendrobium (Tiepi Shihu)",
+      "products": [
+        "人参石斛鸡汤",
+        "貝母鱷魚肉湯",
+        "鐵皮石斛粉",
+        "西洋參石斛茶"
+      ]
+    },
+    {
+      "zh": "黃芪/北芪",
+      "en": "Astragalus Root (Huang Qi)",
+      "products": [
+        "健脾益氣湯",
+        "西洋蔘活力補氣飲",
+        "美貴富靚湯",
+        "強筋壯骨鹿筋湯"
+      ]
+    },
+    {
+      "zh": "五指毛桃",
+      "en": "Hairy Fig Root (Wu Zhi Mao Tao)",
+      "products": [
+        "貝母海星湯",
+        "杜仲桑寄生湯",
+        "虎乳靈芝湯"
+      ]
+    },
+    {
+      "zh": "巴戟天",
+      "en": "Morinda Root (Ba Ji Tian)",
+      "products": [
+        "巴戟補腎湯",
+        "美貴富靚湯",
+        "強筋壯骨鹿筋湯"
+      ]
+    },
+    {
+      "zh": "當歸",
+      "en": "Angelica Root (Dang Gui)",
+      "products": [
+        "補血聖藥當歸飲",
+        "南棗八珍湯",
+        "金銀花土茯苓湯"
+      ]
+    },
+    {
+      "zh": "紅蔘/紅參",
+      "en": "Red Ginseng",
+      "products": [
+        "紅蔘理氣健脾茶",
+        "紅參玫瑰花茶",
+        "鹿茸八寶養生湯"
+      ]
+    },
+    {
+      "zh": "菊花",
+      "en": "Chrysanthemum",
+      "products": [
+        "五花茶",
+        "羅漢果五花茶",
+        "杞子明目茶"
+      ]
+    },
+    {
+      "zh": "薄荷",
+      "en": "Peppermint Leaf",
+      "products": [
+        "西洋蔘潤喉茶",
+        "將軍止咳茶",
+        "玫瑰寧心茶"
+      ]
+    },
+    {
+      "zh": "金銀花",
+      "en": "Honeysuckle Flower",
+      "products": [
+        "五花茶",
+        "羅漢果五花茶",
+        "金銀花土茯苓湯"
+      ]
+    },
+    {
+      "zh": "雪耳/銀耳",
+      "en": "Snow Fungus (Tremella)",
+      "products": [
+        "貝母海星湯",
+        "虎乳靈芝湯",
+        "雪梨雪耳湯"
+      ]
+    },
+    {
+      "zh": "何首烏",
+      "en": "Fleeceflower Root (He Shou Wu)",
+      "products": [
+        "杜仲桑寄生湯",
+        "美貴富靚湯"
+      ]
+    },
+    {
+      "zh": "南棗",
+      "en": "Yiwu South Jujube (Nan Zao)",
+      "products": [
+        "义乌南枣",
+        "南棗八珍湯"
+      ]
+    },
+    {
+      "zh": "合歡花",
+      "en": "Albizia Flower (He Huan Hua)",
+      "products": [
+        "合歡花安睡茶",
+        "玫瑰寧心茶"
+      ]
+    },
+    {
+      "zh": "土茯苓",
+      "en": "Smilax Root (Tu Fu Ling)",
+      "products": [
+        "金銀花土茯苓湯",
+        "祛濕茶"
+      ]
+    },
+    {
+      "zh": "山楂",
+      "en": "Hawthorn Berry (Shan Zha)",
+      "products": [
+        "太子蔘開胃湯",
+        "桂花酸梅湯"
+      ]
+    },
+    {
+      "zh": "川貝/貝母",
+      "en": "Fritillaria Bulb (Bei Mu)",
+      "products": [
+        "貝母鱷魚肉湯",
+        "貝母海星湯"
+      ]
+    },
+    {
+      "zh": "木棉花",
+      "en": "Kapok Flower (Mu Mian Hua)",
+      "products": [
+        "五花茶",
+        "羅漢果五花茶"
+      ]
+    },
+    {
+      "zh": "杜仲",
+      "en": "Eucommia Bark (Du Zhong)",
+      "products": [
+        "杜仲桑寄生湯",
+        "巴戟補腎湯"
+      ]
+    },
+    {
+      "zh": "桑寄生",
+      "en": "Mulberry Mistletoe (Sang Ji Sheng)",
+      "products": [
+        "杜仲桑寄生湯",
+        "桑寄生蓮子湯"
+      ]
+    },
+    {
+      "zh": "桑椹子",
+      "en": "Dried Mulberry Fruit",
+      "products": [
+        "補血聖藥當歸飲",
+        "美貴富靚湯"
+      ]
+    },
+    {
+      "zh": "決明子",
+      "en": "Cassia Seed (Jue Ming Zi)",
+      "products": [
+        "西洋蔘杞子護肝茶",
+        "杞子明目茶"
+      ]
+    },
+    {
+      "zh": "沙參",
+      "en": "Adenophora / Glehnia Root (Sha Shen)",
+      "products": [
+        "貝母海星湯",
+        "清補涼"
+      ]
+    },
+    {
+      "zh": "浮小麥",
+      "en": "Light Wheat (Fu Xiao Mai)",
+      "products": [
+        "合歡花安睡茶",
+        "安神養心湯"
+      ]
+    },
+    {
+      "zh": "炒棗仁/酸棗仁",
+      "en": "Spiny Jujube Seed (Suan Zao Ren)",
+      "products": [
+        "合歡花安睡茶",
+        "安神養心湯"
+      ]
+    },
+    {
+      "zh": "熟地黃",
+      "en": "Prepared Rehmannia (Shu Di)",
+      "products": [
+        "補血聖藥當歸飲",
+        "美貴富靚湯"
+      ]
+    },
+    {
+      "zh": "玫瑰花",
+      "en": "Dried Rose Buds",
+      "products": [
+        "紅參玫瑰花茶",
+        "玫瑰寧心茶"
+      ]
+    },
+    {
+      "zh": "羅漢果",
+      "en": "Monk Fruit (Luo Han Guo)",
+      "products": [
+        "將軍止咳茶",
+        "羅漢果五花茶"
+      ]
+    },
+    {
+      "zh": "胖大海",
+      "en": "Boat-Fruited Sterculia (Pang Da Hai)",
+      "products": [
+        "西洋蔘潤喉茶",
+        "將軍止咳茶"
+      ]
+    },
+    {
+      "zh": "蟲草花",
+      "en": "Cordyceps Flower",
+      "products": [
+        "貝母鱷魚肉湯",
+        "蟲草花西洋蔘鴨湯"
+      ]
+    },
+    {
+      "zh": "陳皮",
+      "en": "Aged Tangerine Peel (Chen Pi)",
+      "products": [
+        "貝母鱷魚肉湯",
+        "鹿茸八寶養生湯"
+      ]
+    },
+    {
+      "zh": "雞蛋花",
+      "en": "Frangipani Flower",
+      "products": [
+        "五花茶",
+        "羅漢果五花茶"
+      ]
+    },
+    {
+      "zh": "雪梨乾",
+      "en": "Dried Snow Pear",
+      "products": [
+        "虎乳靈芝湯",
+        "雪梨雪耳湯"
+      ]
+    },
+    {
+      "zh": "黑豆",
+      "en": "Black Bean",
+      "products": [
+        "巴戟補腎湯",
+        "美貴富靚湯"
+      ]
+    },
+    {
+      "zh": "三七",
+      "en": "Notoginseng (San Qi)",
+      "products": [
+        "西洋參石斛茶"
+      ]
+    },
+    {
+      "zh": "天麻",
+      "en": "Gastrodia Root (Tian Ma)",
+      "products": [
+        "天麻補腦湯"
+      ]
+    },
+    {
+      "zh": "太子蔘",
+      "en": "Pseudostellaria Root (Tai Zi Shen)",
+      "products": [
+        "太子蔘開胃湯"
+      ]
+    },
+    {
+      "zh": "扁豆",
+      "en": "White Hyacinth Bean",
+      "products": [
+        "祛濕茶"
+      ]
+    },
+    {
+      "zh": "桂花",
+      "en": "Osmanthus Flower",
+      "products": [
+        "桂花酸梅湯"
+      ]
+    },
+    {
+      "zh": "桑葉",
+      "en": "Mulberry Leaf",
+      "products": [
+        "西洋蔘潤喉茶"
+      ]
+    },
+    {
+      "zh": "海星乾",
+      "en": "Dried Starfish",
+      "products": [
+        "貝母海星湯"
+      ]
+    },
+    {
+      "zh": "火麻仁",
+      "en": "Hemp Seed (Huo Ma Ren)",
+      "products": [
+        "槐花火麻仁茶"
+      ]
+    },
+    {
+      "zh": "烏梅",
+      "en": "Smoked Plum (Wu Mei)",
+      "products": [
+        "桂花酸梅湯"
+      ]
+    },
+    {
+      "zh": "玉竹",
+      "en": "Solomon's Seal (Yu Zhu)",
+      "products": [
+        "清補涼"
+      ]
+    },
+    {
+      "zh": "穀芽/麥芽",
+      "en": "Malt / Rice Sprout (Gu Ya / Mai Ya)",
+      "products": [
+        "太子蔘開胃湯"
+      ]
+    },
+    {
+      "zh": "葛花",
+      "en": "Kudzu Flower (Ge Hua)",
+      "products": [
+        "西洋蔘杞子護肝茶"
+      ]
+    },
+    {
+      "zh": "虎乳靈芝",
+      "en": "Tiger Milk Mushroom",
+      "products": [
+        "虎乳靈芝湯"
+      ]
+    },
+    {
+      "zh": "蜜棗",
+      "en": "Candied Dates (Mi Zao)",
+      "products": [
+        "貝母鱷魚肉湯"
+      ]
+    },
+    {
+      "zh": "赤小豆",
+      "en": "Adzuki Bean",
+      "products": [
+        "祛濕茶"
+      ]
+    },
+    {
+      "zh": "長白山人蔘",
+      "en": "Changbai Ginseng",
+      "products": [
+        "人参石斛鸡汤"
+      ]
+    },
+    {
+      "zh": "鱷魚肉乾",
+      "en": "Dried Crocodile Meat",
+      "products": [
+        "貝母鱷魚肉湯"
+      ]
+    },
+    {
+      "zh": "鹿尾巴",
+      "en": "Deer Tail",
+      "products": [
+        "鹿尾巴壯腰補腎湯"
+      ]
+    },
+    {
+      "zh": "鹿筋",
+      "en": "Deer Tendon",
+      "products": [
+        "強筋壯骨鹿筋湯"
+      ]
+    },
+    {
+      "zh": "鹿茸",
+      "en": "Deer Antler",
+      "products": [
+        "鹿茸八寶養生湯"
+      ]
+    }
+  ]
+}

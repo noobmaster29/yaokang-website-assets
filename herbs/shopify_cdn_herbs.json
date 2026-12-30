@@ -1,0 +1,216 @@
+{
+  "uploadedAt": "2026-12-30T05:52:52.622Z",
+  "count": 21,
+  "herbs": [
+    {
+      "slug": "tiger-milk-mushroom",
+      "file": "tiger-milk-mushroom.jpg",
+      "source": "IMG_2698.jpg",
+      "zh": "虎乳靈芝",
+      "en": "Tiger Milk Mushroom",
+      "shopifyFileId": "gid://shopify/MediaImage/39199670108316",
+      "shopifyFilename": "yk-herb-tiger-milk-mushroom.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-tiger-milk-mushroom.jpg?v=1798609910"
+    },
+    {
+      "slug": "dendrobium",
+      "file": "dendrobium.jpg",
+      "source": "IMG_2701.jpg",
+      "zh": "鐵皮石斛",
+      "en": "Dendrobium (Tiepi Shihu)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199671681180",
+      "shopifyFilename": "yk-herb-dendrobium.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-dendrobium.jpg?v=1798609913"
+    },
+    {
+      "slug": "smilax-root",
+      "file": "smilax-root.jpg",
+      "source": "IMG_2705.jpg",
+      "zh": "土茯苓",
+      "en": "Smilax Root (Tu Fu Ling)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199672860828",
+      "shopifyFilename": "yk-herb-smilax-root.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-smilax-root.jpg?v=1798609917"
+    },
+    {
+      "slug": "gastrodia-root",
+      "file": "gastrodia-root.jpg",
+      "source": "IMG_2706.jpg",
+      "zh": "天麻",
+      "en": "Gastrodia Root (Tian Ma)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199673712796",
+      "shopifyFilename": "yk-herb-gastrodia-root.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-gastrodia-root.jpg?v=1798609919"
+    },
+    {
+      "slug": "monk-fruit",
+      "file": "monk-fruit.jpg",
+      "source": "IMG_2700.jpg",
+      "zh": "羅漢果",
+      "en": "Monk Fruit (Luo Han Guo)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199674728604",
+      "shopifyFilename": "yk-herb-monk-fruit.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-monk-fruit.jpg?v=1798609921"
+    },
+    {
+      "slug": "eucommia-bark",
+      "file": "eucommia-bark.jpg",
+      "source": "IMG_2751.jpg",
+      "zh": "杜仲",
+      "en": "Eucommia Bark (Du Zhong)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199675777180",
+      "shopifyFilename": "yk-herb-eucommia-bark.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-eucommia-bark.jpg?v=1798609924"
+    },
+    {
+      "slug": "poria",
+      "file": "poria.jpg",
+      "source": "IMG_2722.jpg",
+      "zh": "茯苓",
+      "en": "Poria (Fu Ling)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199676399772",
+      "shopifyFilename": "yk-herb-poria.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-poria.jpg?v=1798609927"
+    },
+    {
+      "slug": "red-dates",
+      "file": "red-dates.jpg",
+      "source": "IMG_2703.jpg",
+      "zh": "紅棗",
+      "en": "Red Dates (Hong Zao)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199677612188",
+      "shopifyFilename": "yk-herb-red-dates.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-red-dates.jpg?v=1798609930"
+    },
+    {
+      "slug": "lily-bulb",
+      "file": "lily-bulb.jpg",
+      "source": "IMG_2711.jpg",
+      "zh": "百合",
+      "en": "Lily Bulb (Bai He)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199678169244",
+      "shopifyFilename": "yk-herb-lily-bulb.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-lily-bulb.jpg?v=1798609932"
+    },
+    {
+      "slug": "ophiopogon-root",
+      "file": "ophiopogon-root.jpg",
+      "source": "IMG_2714.jpg",
+      "zh": "麥冬",
+      "en": "Ophiopogon Root (Mai Dong)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199679578268",
+      "shopifyFilename": "yk-herb-ophiopogon-root.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-ophiopogon-root.jpg?v=1798609935"
+    },
+    {
+      "slug": "atractylodes",
+      "file": "atractylodes.jpg",
+      "source": "IMG_2729.jpg",
+      "zh": "白朮",
+      "en": "Atractylodes (Bai Zhu)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199679873180",
+      "shopifyFilename": "yk-herb-atractylodes.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-atractylodes.jpg?v=1798609938"
+    },
+    {
+      "slug": "lotus-seeds",
+      "file": "lotus-seeds.jpg",
+      "source": "IMG_2712.jpg",
+      "zh": "蓮子",
+      "en": "Lotus Seeds (Lian Zi)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199680299164",
+      "shopifyFilename": "yk-herb-lotus-seeds.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-lotus-seeds.jpg?v=1798609940"
+    },
+    {
+      "slug": "astragalus-root",
+      "file": "astragalus-root.jpg",
+      "source": "IMG_2736.jpg",
+      "zh": "黃芪",
+      "en": "Astragalus Root (Huang Qi)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199681151132",
+      "shopifyFilename": "yk-herb-astragalus-root.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-astragalus-root.jpg?v=1798609942"
+    },
+    {
+      "slug": "honeysuckle-flower",
+      "file": "honeysuckle-flower.jpg",
+      "source": "IMG_2728.jpg",
+      "zh": "金銀花",
+      "en": "Honeysuckle Flower",
+      "shopifyFileId": "gid://shopify/MediaImage/39199681478812",
+      "shopifyFilename": "yk-herb-honeysuckle-flower.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-honeysuckle-flower.jpg?v=1798609945"
+    },
+    {
+      "slug": "chrysanthemum",
+      "file": "chrysanthemum.jpg",
+      "source": "IMG_2725.jpg",
+      "zh": "胎菊 / 菊花",
+      "en": "Chrysanthemum Buds",
+      "shopifyFileId": "gid://shopify/MediaImage/39199683018908",
+      "shopifyFilename": "yk-herb-chrysanthemum.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-chrysanthemum.jpg?v=1798609949"
+    },
+    {
+      "slug": "snow-fungus",
+      "file": "snow-fungus.jpg",
+      "source": "IMG_2762.jpg",
+      "zh": "雪耳",
+      "en": "Snow Fungus (Tremella)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199683707036",
+      "shopifyFilename": "yk-herb-snow-fungus.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-snow-fungus.jpg?v=1798609952"
+    },
+    {
+      "slug": "dried-rose-buds",
+      "file": "dried-rose-buds.jpg",
+      "source": "IMG_2724.jpg",
+      "zh": "玫瑰花",
+      "en": "Dried Rose Buds",
+      "shopifyFileId": "gid://shopify/MediaImage/39199684821148",
+      "shopifyFilename": "yk-herb-dried-rose-buds.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-dried-rose-buds.jpg?v=1798609955"
+    },
+    {
+      "slug": "hawthorn-berry",
+      "file": "hawthorn-berry.jpg",
+      "source": "IMG_2731.jpg",
+      "zh": "山楂",
+      "en": "Hawthorn Berry (Shan Zha)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199685476508",
+      "shopifyFilename": "yk-herb-hawthorn-berry.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-hawthorn-berry.jpg?v=1798609958"
+    },
+    {
+      "slug": "pseudostellaria-root",
+      "file": "pseudostellaria-root.jpg",
+      "source": "IMG_2723.jpg",
+      "zh": "太子蔘",
+      "en": "Pseudostellaria Root (Tai Zi Shen)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199686656156",
+      "shopifyFilename": "yk-herb-pseudostellaria-root.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-pseudostellaria-root.jpg?v=1798609961"
+    },
+    {
+      "slug": "aged-tangerine-peel",
+      "file": "aged-tangerine-peel.jpg",
+      "source": "IMG_2726.jpg",
+      "zh": "陳皮",
+      "en": "Aged Tangerine Peel (Chen Pi)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199688097948",
+      "shopifyFilename": "yk-herb-aged-tangerine-peel.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-aged-tangerine-peel.jpg?v=1798609965"
+    },
+    {
+      "slug": "deer-tendon",
+      "file": "deer-tendon.jpg",
+      "source": "IMG_2727.jpg",
+      "zh": "鹿筋",
+      "en": "Deer Tendon (Lu Jin)",
+      "shopifyFileId": "gid://shopify/MediaImage/39199688687772",
+      "shopifyFilename": "yk-herb-deer-tendon.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-deer-tendon.jpg?v=1798609967"
+    }
+  ]
+}
