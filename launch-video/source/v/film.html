@@ -1,0 +1,245 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Lora:ital,wght@0,500..700;1,500&family=Inter:wght@400..700&family=Noto+Sans+TC:wght@500;700&display=block">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#14261b;font-family:Inter,'Noto Sans TC',sans-serif;-webkit-font-smoothing:antialiased}
+.abs,.sc{position:absolute}.sc{inset:0;overflow:hidden}
+#film{position:relative;width:1080px;height:1920px;overflow:hidden}
+.zh{font-family:'LXGW WenKai TC';font-weight:700;line-height:1.12;letter-spacing:.01em;white-space:nowrap}
+.en{font-family:Lora,serif;font-weight:500;line-height:1.25;white-space:nowrap}
+.c{left:0;width:1080px;text-align:center}
+.gold{color:#E3BC78}
+/* line mask */
+.ln{display:block;overflow:hidden;padding:.12em 0 .16em;margin:-.12em 0 -.16em}.ln>span{display:inline-block;will-change:auto}
+.cut{position:absolute;inset:-96px -54px;background-size:cover;background-position:center}
+/* cabinet */
+#cab{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+.dr{position:absolute;border-radius:10px;background:linear-gradient(160deg,#6b452c,#4a2d1b 60%,#3a2214);box-shadow:inset 0 2px 0 rgba(255,214,160,.28),inset 0 -5px 10px rgba(0,0,0,.45),0 3px 8px rgba(0,0,0,.5);overflow:hidden}
+.dr i{position:absolute;left:9px;right:9px;top:9px;bottom:45px;border-radius:5px;background-size:cover;background-position:center;box-shadow:inset 0 0 0 1px rgba(0,0,0,.4)}
+.dr i:after{content:'';position:absolute;inset:0;border-radius:5px;box-shadow:inset 0 8px 16px rgba(0,0,0,.55),inset 0 -2px 6px rgba(0,0,0,.35)}
+.dr b{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);font:700 20px/29px 'LXGW WenKai TC';color:#3a2415;background:linear-gradient(#f4e3bd,#d8b573);padding:0 12px;border-radius:4px;white-space:nowrap;box-shadow:0 1px 3px rgba(0,0,0,.5)}
+/* phone */
+#pw{position:absolute;left:0;top:0;width:1080px;height:1920px;perspective:2400px}
+#ph{position:absolute;left:260px;top:585px;width:560px;height:1212px;transform-style:preserve-3d}
+#ph .bz{position:absolute;inset:-17px;border-radius:93px;background:linear-gradient(120deg,#5b5f5c,#20231f 18%,#0d0f0d 50%,#2a2d2a 85%,#6a6e6a);box-shadow:0 60px 120px rgba(0,0,0,.45),0 20px 40px rgba(0,0,0,.3)}
+#ph .bz:after{content:'';position:absolute;inset:5px;border-radius:88px;background:#050605}
+#scr{position:absolute;inset:0;border-radius:76px;overflow:hidden;background:#eceef4}
+#scr .pg{position:absolute;left:0;top:63px;width:560px}
+#stat{position:absolute;left:0;top:0;right:0;height:64px;background:#eceef4;font:600 23px/62px Inter;color:#1b2a20;padding-left:54px}
+#isl{position:absolute;left:50%;top:14px;width:158px;height:42px;margin-left:-79px;border-radius:22px;background:#050605}
+#stat svg{position:absolute;right:38px;top:20px}
+#gl{position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.55) 50%,transparent 58%)}
+.tap{position:absolute;width:96px;height:96px;margin:-48px;border-radius:50%;background:rgba(227,188,120,.55);border:4px solid #fff;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.pk{position:absolute;filter:drop-shadow(0 26px 30px rgba(0,0,0,.34))}
+.num{font:700 300px/1 Lora}
+.orb{position:absolute;border-radius:50%;background-size:cover;background-position:center;box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 0 0 6px rgba(255,255,255,.14)}
+.orb b{position:absolute;left:50%;bottom:-26px;transform:translateX(-50%);background:#FAF6EA;color:#21402d;font:700 36px/58px 'LXGW WenKai TC';padding:0 26px;border-radius:30px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.seal{width:390px;height:390px;border-radius:50%;background:#A5262B;color:#FFF3DC;text-align:center;box-shadow:0 20px 50px rgba(90,10,10,.4),inset 0 0 0 9px #A5262B,inset 0 0 0 14px rgba(255,243,220,.85)}
+.pill{display:inline-block;border-radius:99px}
+#grain{position:absolute;inset:0;pointer-events:none}
+
+.wide,.wide #film{width:1920px;height:1080px}
+.wide .c{width:1920px}
+.wide .stage{inset:auto;left:0;top:0;width:1080px;height:1920px;overflow:visible;transform-origin:0 0;transform:translate(909px,-369px) scale(.78)}
+.wide #s2{z-index:1}.wide .stage .c,.wide .grp .c{width:1080px}
+.grp{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+.wide #gA{transform:translate(37px,97px) scale(.82)}.wide #gB{transform:translate(941px,-580px) scale(.85)}.wide #gE{transform:translate(506px,-310px) scale(.84)}
+.wide .lt{left:120px;width:900px;text-align:left}
+.wide #ros{left:640px!important;top:-140px!important;width:1400px!important}
+.wide #clin>.abs{background:linear-gradient(90deg,rgba(8,22,14,.9),rgba(8,22,14,.74) 46%,rgba(8,22,14,.1) 82%)!important}
+</style></head><body><script>const WIDE=location.search.includes("wide"),VW=WIDE?1920:1080,VH=WIDE?1080:1920;if(WIDE)document.body.classList.add("wide")</script><div id="film">
+
+<div class="sc" id="s1"><div id="cuts"></div><div class="abs" style="inset:0;background:radial-gradient(ellipse 95% 38% at 50% 46%,rgba(8,20,13,.78),rgba(8,20,13,.28) 72%,rgba(8,20,13,.45))"></div></div>
+
+<div class="sc" id="s2"><div id="clip" class="abs" style="left:0;top:0;width:1080px;height:1920px;overflow:hidden;background:#24150c"><div id="cab"></div></div></div>
+<div class="sc" id="bgG" style="background:radial-gradient(circle at 50% 58%,#3f6b4b,#274a34 48%,#162c1f)"><img id="ros" src="a/rosette.png" class="abs" style="left:-160px;top:420px;width:1400px;opacity:.1"></div>
+<div class="sc" id="bgC" style="background:radial-gradient(circle at 50% 60%,#fffdf6,#F7F1E1 55%,#EADfC6)"></div>
+<div class="sc stage" id="orbs"></div>
+<div class="sc stage" id="back"></div>
+<div id="pw" class="stage"><div id="ph"><div class="bz"></div><div id="scr"></div></div></div>
+<div class="sc stage" id="front"></div>
+
+<div class="sc" id="clin"><div id="tp" class="cut" style="background-image:url(a/m_tp.jpg)"></div><div id="yl" class="cut" style="background-image:url(a/m_yl.jpg)"></div><div class="abs" style="inset:0;background:linear-gradient(rgba(10,26,17,.35),rgba(10,26,17,.2) 30%,rgba(10,26,17,.86) 78%)"></div></div>
+
+<div class="sc" id="offer" style="background:radial-gradient(circle at 50% 42%,#3f6b4b,#274a34 48%,#162c1f)"><div class="grp" id="gA"></div><div class="grp" id="gB"></div></div>
+<div class="sc" id="end" style="background:radial-gradient(circle at 50% 40%,#3b6547,#234430 48%,#12251a)"><div class="grp" id="gE"></div></div>
+<div class="sc" id="txt"></div>
+<canvas id="grain" width="1080" height="1920"></canvas>
+<div class="sc" id="flash" style="background:#fffaf0"></div>
+</div>
+<script>
+const $=q=>document.querySelector(q),mk=(p,h)=>{const d=document.createElement('div');d.innerHTML=h;const n=d.firstElementChild;(typeof p=='string'?$(p):p).appendChild(n);return n};
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),L=(a,b,k)=>a+(b-a)*k;
+const E={o:x=>1-Math.pow(1-x,4),i:x=>x*x*x,io:x=>x<.5?8*x**4:1-Math.pow(-2*x+2,4)/2,oo:x=>x>=1?1:1-Math.pow(2,-10*x),
+ b:x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},s:x=>x<=0?0:1-Math.exp(-6.2*x)*Math.cos(9*x)};
+const P=(t,a,d,e=E.o)=>e(cl((t-a)/d));
+const show=(n,v)=>{n.style.display=v?'':'none'};
+const T=(n,x,y,s=1,r=0,o=1)=>{n.style.transform=`translate(${x}px,${y}px) rotate(${r}deg) scale(${s})`;n.style.opacity=o};
+/* ---- text blocks: lines slide up from a mask, leave upward ---- */
+const txts=[];
+function text(a,b,y,lines,o={}){const n=mk('#txt',`<div class="abs ${o.l?"c lt":"c"}" style="top:${y}px;color:${o.color||'#fff'}">${lines.map(l=>`<span class="ln" style="font-size:${l.s}px;margin-top:${l.mt||0}px"><span class="${l.en?'en':'zh'}" style="${l.st||''}">${l.t}</span></span>`).join('')}</div>`);txts.push({a,b,n,sp:[...n.querySelectorAll('.ln>span')],lines,o})}
+const W='text-shadow:0 4px 30px rgba(0,0,0,.55)';
+let G;if(WIDE){G='color:#274a34';const l={l:1};
+text(-1,3.35,205,[{t:'咁多藥材，',s:180,st:W,d:0},{t:'點揀好？',s:180,st:W,d:3},{t:'So many herbs. Where do you start?',en:1,s:56,mt:24,st:W,d:0}]);
+text(4,5.05,385,[{t:'成個藥材櫃',s:200,st:W},{t:'The whole herb cabinet…',en:1,s:62,mt:16,st:W}]);
+text(5.25,6.9,400,[{t:'放入你手機',s:136},{t:'…now in your pocket',en:1,s:60,mt:16,st:'color:#E3BC78'}],l);
+text(7,9.85,330,[{t:'耀康',s:118},{t:'全新官網上線',s:118,mt:8},{t:'Our new website is live',en:1,s:60,mt:20,st:'color:#E3BC78'}],l);
+text(10.05,13.85,320,[{t:'3 下點選，',s:146,st:G},{t:'搵到你嗰款',s:146,mt:8,st:G},{t:'3 taps. 20 seconds. Your match.',en:1,s:54,mt:22,st:'color:#A77A32'}],l);
+text(14.05,16.35,305,[{t:'自選 4 包',s:166,st:G},{t:'養生盒',s:166,mt:6,st:G},{t:'Build your own 4-pack box',en:1,s:58,mt:22,st:'color:#A77A32'}],l);
+text(16.6,17.85,280,[{t:'自動享',s:190,st:G},{t:'9 折',s:190,mt:4,st:G},{t:'10% off, automatically',en:1,s:62,mt:22,st:'color:#A77A32'}],l);
+text(18.05,20.85,320,[{t:'25 款本草，',s:146},{t:'逐味睇清楚',s:146,mt:8},{t:'Know every herb in your cup',en:1,s:58,mt:22,st:'color:#E3BC78'}],l);
+text(21.05,22.2,480,[{t:'香港直送上門',s:138},{t:'折後滿 HK$180 免運費',s:68,mt:18},{t:'Free HK delivery from HK$180 after discounts',en:1,s:42,mt:20,st:'color:#E3BC78'}],l);
+text(22.55,23.9,480,[{t:'或到店自取',s:150},{t:'元朗門市 · 免費',s:68,mt:18},{t:'Or pick up free at our Yuen Long shop',en:1,s:44,mt:20,st:'color:#E3BC78'}],l);
+}else{text(-1,3.35,770,[{t:'咁多藥材，',s:176,st:W,d:0},{t:'點揀好？',s:176,st:W,d:3},{t:'So many herbs. Where do you start?',en:1,s:50,mt:26,st:W,d:0}]);
+text(4,5.05,790,[{t:'成個藥材櫃',s:184,st:W},{t:'The whole herb cabinet…',en:1,s:56,mt:16,st:W}]);
+text(5.25,6.9,245,[{t:'放入你手機',s:160},{t:'…now in your pocket',en:1,s:54,mt:10,st:'color:#E3BC78'}]);
+text(7,9.85,225,[{t:'耀康全新官網上線',s:122},{t:'Our new website is live',en:1,s:56,mt:12,st:'color:#E3BC78'}]);
+G='color:#274a34';
+text(10.05,13.85,220,[{t:'3 下點選，搵到你嗰款',s:96,st:G},{t:'3 taps. 20 seconds. Your match.',en:1,s:52,mt:12,st:'color:#A77A32'}]);
+text(14.05,16.35,220,[{t:'自選 4 包養生盒',s:124,st:G},{t:'Build your own 4-pack box',en:1,s:54,mt:10,st:'color:#A77A32'}]);
+text(16.6,17.85,305,[{t:'自動享 9 折',s:168,st:G},{t:'10% off, automatically',en:1,s:58,mt:12,st:'color:#A77A32'}]);
+text(18.05,20.85,220,[{t:'25 款本草，逐味睇清楚',s:92},{t:'Know every herb in your cup',en:1,s:54,mt:12,st:'color:#E3BC78'}]);
+text(21.05,22.2,1210,[{t:'香港直送上門',s:148},{t:'折後滿 HK$180 免運費',s:66,mt:14},{t:'Free HK delivery from HK$180 after discounts',en:1,s:43,mt:16,st:'color:#E3BC78'}]);
+text(22.55,23.9,1210,[{t:'或到店自取',s:148},{t:'元朗門市 · 免費',s:66,mt:14},{t:'Or pick up free at our Yuen Long shop',en:1,s:43,mt:16,st:'color:#E3BC78'}]);
+}
+/* ---- s1 cuts ---- */
+const H={reddate:['紅棗','Red Dates'],rose:['玫瑰花','Rose Buds'],chrys:['菊花','Chrysanthemum'],dendro:['鐵皮石斛','Dendrobium'],hawthorn:['山楂','Hawthorn'],snow:['雪耳','Snow Fungus'],lotus:['蓮子','Lotus Seeds'],honey:['金銀花','Honeysuckle'],monk:['羅漢果','Monk Fruit'],poria:['茯苓','Poria'],astra:['黃芪','Astragalus'],tiger:['虎乳靈芝','Tiger Milk Mushroom']};
+const seq=[['rose',0],['chrys',.5],['hawthorn',1],['dendro',1.5],['lotus',2],['monk',2.25],['honey',2.5],['snow',2.75],['reddate',3]].map(([k,a],i,A)=>({k,a,b:A[i+1]?A[i+1][1]:3.02,n:mk('#cuts',`<div class="cut" style="background-image:url(a/${WIDE?'mw':'m'}_${k}.jpg)"></div>`),tag:mk('#s1',`<div class="abs c" style="top:${WIDE?845:1440}px"><span class="pill zh" style="font-size:50px;padding:14px 40px;background:rgba(250,246,234,.95);color:#21402d">${H[k][0]}<span class="en" style="font-size:34px;margin-left:18px;color:#7a5a22">${H[k][1]}</span></span></div>`)}));
+/* ---- cabinet 5x8, hero tile centre ---- */
+const hh='aged-tangerine-peel astragalus-root atractylodes chrysanthemum dendrobium dried-rose-buds eucommia-bark gastrodia-root hawthorn-berry honeysuckle-flower lily-bulb lotus-seeds monk-fruit ophiopogon-root poria pseudostellaria-root red-dates smilax-root snow-fungus tiger-milk-mushroom'.split(' ');
+const hz='陳皮 黃芪 白朮 菊花 鐵皮石斛 玫瑰花 杜仲 天麻 山楂 金銀花 百合 蓮子 羅漢果 麥冬 茯苓 太子蔘 紅棗 土茯苓 雪耳 虎乳靈芝'.split(' ');
+const ord=[5,1,8,14,9, 11,3,17,12,18, 4,15,0,19,10, 2,13,16,7,3, 9,5,14,6,12, 19,8,11,1,4, 7,10,18,0,15, 13,17,5,2,8];
+const cw=WIDE?204:203,ch=WIDE?204:226,ox=WIDE?10:17,oy=WIDE?14:30,NC=WIDE?9:5,NR=WIDE?5:8,HI=WIDE?22:17,drs=[];if(WIDE){$('#cab').style.width='1920px';$('#cab').style.height='1080px';$('#clip').style.width='1920px';$('#clip').style.height='1080px';$('#tp').style.backgroundImage='url(a/mw_tp.jpg)';$('#yl').style.backgroundImage='url(a/mw_yl.jpg)'}
+for(let r=0;r<NR;r++)for(let c=0;c<NC;c++){const i=r*NC+c,hero=i==HI,h=WIDE?(hero?16:(i*7+r*3)%20):ord[i];drs.push(mk('#cab',`<div class="dr" style="left:${ox+c*(cw+8)}px;top:${oy+r*(ch+8)}px;width:${cw}px;height:${ch}px"><i style="background-image:url(a/${hero?'m_reddate':'h_'+hh[h]}.jpg)"></i><b>${hz[h]}</b></div>`))}
+const hx=ox+(WIDE?4:2)*(cw+8)+cw/2,hy=oy+(WIDE?2:3)*(ch+8)+9+(ch-54)/2;
+/* ---- phone screens ---- */
+const K=560/390,pg={};
+for(const k of ['home.jpg','quiz0.png','quiz1.png','quiz2.png','quizres.jpg','box0.png','box0b.png','box1b.png','box2a.png','box2b.png','box3b.png','herb.jpg'])pg[k.split('.')[0]]=mk('#scr',`<img class="pg" src="a/w_${k}">`);
+mk('#scr',`<div id="stat">9:41<svg width="76" height="26" viewBox="0 0 76 26" fill="#1b2a20"><rect x="0" y="14" width="5" height="9" rx="1.5"/><rect x="8" y="10" width="5" height="13" rx="1.5"/><rect x="16" y="5" width="5" height="18" rx="1.5"/><rect x="34" y="5" width="35" height="18" rx="5" fill="none" stroke="#1b2a20" stroke-width="2"/><rect x="37.500" y="8.500" width="24" height="11" rx="2"/><rect x="71" y="11" width="3" height="7" rx="1.5"/></svg></div>`);
+mk('#scr','<div id="isl"></div>');mk('#scr','<div id="gl"></div>');
+const taps=[[11,278,605],[11.5,195,404],[12,195,586],[14.5,102,539],[15,288,539],[15.5,288,474],[16,102,474]].map(([t,x,y])=>({t,n:mk('#scr',`<div class="tap" style="left:${x*K}px;top:${63+y*K}px"></div>`)}));
+/* ---- packs ---- */
+const pk=(p,k,w)=>mk(p,`<img class="pk" src="a/k_${k}.png" style="width:${w}px;left:${540-w/2}px;top:${960-w*.72}px">`);
+const heroPk=[['024604',-335,330,-14,370],['031516',335,330,14,370],['100124',-385,-150,-9,330],['331356',392,-130,9,290],['181468',-300,720,-20,330],['917916',305,725,18,330]].map(([k,x,y,r,w],i)=>({n:pk('#back',k,w),x,y,r,i}));
+const boxPk=[['140252',102,300],['728924',288,300],['181468',288,235],['100124',102,235]].map(([k,x,y],i)=>({n:pk('#front',k,430),x:260+x*K-540,y:648+y*K-960,i}));
+const seal=mk('#front',`<div class="abs seal" style="left:640px;top:1270px"><div class="zh" style="font-size:150px;margin-top:84px">9 折</div><div class="en" style="font-size:54px;font-weight:700">10% OFF</div></div>`);
+const nums=[1,2,3].map(i=>mk('#back',`<div class="abs num" style="left:${i==2?850:40}px;top:${[640,980,1320][i-1]}px;width:200px;text-align:center;color:#C79A4E">${i}</div>`));
+const orbs=[['rose','玫瑰花',-370,760,300,0],['chrys','菊花',380,900,270,.15],['dendro','鐵皮石斛',-390,1180,260,.3],['hawthorn','山楂',375,1330,310,.45],['snow','雪耳',-350,1600,280,.6]].map(([k,z,x,y,s,d])=>({n:mk('#orbs',`<div class="orb" style="left:${540-s/2}px;top:${y-s/2}px;width:${s}px;height:${s}px;background-image:url(a/m_${k}.jpg)"><b>${z}</b></div>`),x,d}));
+/* ---- offer ---- */
+const of={
+ rb:mk('#gA','<div class="abs c" style="top:250px"><span class="pill" style="background:#A5262B;color:#FFF3DC;padding:16px 44px;font-size:46px"><span class="zh">新網站上線禮遇</span><span class="en" style="margin-left:18px;font-size:36px">Launch offer</span></span></div>'),
+ a:mk('#gA','<div class="abs c zh" style="top:385px;color:#fff;font-size:92px">首次網購</div>'),
+ b:mk('#gA','<div class="abs c" style="top:480px;color:#E3BC78"><span class="zh" style="font-size:150px">減</span><span style="font:700 250px/1.1 Lora;letter-spacing:-.02em"> HK$30</span></div>'),
+ e:mk('#gA','<div class="abs c en" style="top:772px;color:#fff;font-size:45px">HK$30 off your first online order of HK$180+</div>'),
+ t:mk('#gB','<div class="abs" style="left:110px;top:890px;width:860px;height:300px;border-radius:36px;background:#FAF6EA;box-shadow:0 40px 80px rgba(0,0,0,.35);text-align:center"><div style="position:absolute;inset:14px;border:3px dashed #C79A4E;border-radius:26px"></div><div style="font-size:36px;color:#7a5a22;margin-top:44px;font-family:\'LXGW WenKai TC\';font-weight:700">滿 HK$180 · 輸入優惠碼 <span class="en" style="font-size:33px">Use code</span></div><div id="code" style="font:700 108px/1.35 Inter;letter-spacing:.04em;color:#274a34"></div></div>'),
+ f:mk('#gB','<div class="abs c" style="top:1222px;color:rgba(255,255,255,.82);font-size:27px;line-height:1.5">優惠碼不可與自選養生盒 9 折同時使用；禮品卡除外<br>Can’t be combined with the Build Your Box 10% off. Excludes gift cards.</div>')};
+const offPk=[['728924',-350,-16],['031516',-175,-7],['331356',0,0],['024604',175,7],['140252',350,16]].map(([k,x,r],i)=>({n:pk('#gB',k,i==2?300:350),x,r,i}));
+/* ---- end ---- */
+const en={glow:mk('#gE','<div class="abs" style="left:40px;top:140px;width:1000px;height:1000px;border-radius:50%;background:radial-gradient(circle,rgba(227,188,120,.32),transparent 65%)"></div>'),
+ r:mk('#gE','<img class="abs" src="a/rosette.png" style="left:350px;top:450px;width:380px">'),
+ l:mk('#gE','<div class="abs c" style="top:885px;color:#fff"><div class="zh" style="font-size:118px">耀康中醫藥中心</div><div class="en" style="font-size:66px;margin-top:10px;color:#CFE3D2">YaoKang Health</div></div>'),
+ u:mk('#gE','<div class="abs c" style="top:1180px"><span class="pill" style="background:#E3BC78;color:#1c3626;font:700 62px/1 Inter;padding:38px 64px">yaokanghealth.com</span></div>'),
+ s:mk('#gE','<div class="abs c" style="top:1375px;color:#fff"><span class="zh" style="font-size:62px">即刻去逛逛</span><span class="en" style="font-size:50px;margin-left:24px;color:#E3BC78">Come take a look</span></div>'),
+ d:mk('#gE','<div class="abs c" style="top:1530px;color:rgba(255,255,255,.62);font-size:25px;line-height:1.5">日常養生食品及草本茶飲，並非藥物<br>Everyday wellness food and herbal tea, not medicine</div>')};
+/* ---- dust ---- */
+let sd=7;const rn=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const dust=[...Array(60)].map(()=>({x:rn()*VW,y:rn()*VH,r:1+rn()*3.2,v:12+rn()*40,p:rn()*6.3}));
+$('#grain').width=VW;$('#grain').height=VH;const ctx=$('#grain').getContext('2d');
+const S=(a,b,t)=>t>=a&&t<b;
+window.render=t=>{
+ // texts
+ for(const x of txts){const on=S(x.a,x.b+.3,t);show(x.n,on);if(!on)continue;x.sp.forEach((s,i)=>{const d=x.lines[i].d,a=d!==undefined?(d==0?-1:d-1.0):x.a+i*.09;const k=P(t,a,.5,E.oo),o=P(t,x.b,.28,E.i);s.style.transform=`translateY(${(1-k)*125-o*130}%)`})}
+ // s1
+ show($('#s1'),t<3.02);for(const c of seq){const on=S(c.a,c.b,t);show(c.n,on);show(c.tag,on&&c.k!='reddate');if(on){const k=(t-c.a);c.n.style.transform=`scale(${1.16-.1*E.oo(cl(k/.45))+k*.05}) rotate(${(seq.indexOf(c)%2?1:-1)*(1.6-1.6*E.oo(cl(k/.45)))}deg)`;c.tag.style.transform=`scale(${.9+.1*P(k,0,.18,E.b)})`}}
+ // s2 cabinet
+ const s2=S(3,6.05,t);show($('#s2'),s2);
+ const KS=WIDE?.78:1,scrL=WIDE?909+260*.78:260,scrT=WIDE?-369+585*.78:585,PW=560*KS,PH=1212*KS;
+ if(s2){const z=P(t,3,1,E.io),s0=12.4,s=Math.exp(L(Math.log(s0),0,z))*(1+.035*cl((t-4)/1));
+  const k=P(t,5,.9,E.io);
+  // camera: hero tile centre -> whole wall
+  const cx=L(hx,VW/2,z),cy=L(hy,VH/2,z);
+  const cabS=s,tx=VW/2-cx*cabS,ty=VH/2-cy*cabS;$('#cab').style.transform=`translate(${tx}px,${ty}px) scale(${cabS})`;
+  const w=L(VW,PW,k),h=L(VH,PH,k);
+  const C=$('#clip');C.style.transformOrigin='0 0';
+  // scale wall to fit phone width, crop height
+  const sc=L(1,Math.max(PW/VW,PH/VH),k);
+  C.style.width=w/sc+'px';C.style.height=h/sc+'px';C.style.borderRadius=L(0,76*KS,cl(k*1.4))/sc+'px';
+  C.style.transform=`translate(${L(0,scrL,k)}px,${L(0,scrT,k)}px) scale(${sc})`;
+  C.firstElementChild.style.marginLeft=(w/sc-VW)/2+'px';
+  C.style.filter=`brightness(${1-.42*P(t,3.9,.35)*(1-P(t,5,.5))})`;
+  show($('#s2'),true);$('#s2').style.zIndex=t>=5?5:1;
+  drs.forEach((d,i)=>{const r=Math.floor(i/NC),c=i%NC,dd=Math.hypot(r-(NR-1)/2,c-(NC-1)/2)*.045;const q=i==HI?0:Math.sin(cl((t-4-dd)/.4)*Math.PI);d.style.transform=`scale(${1+.07*q})`;d.style.filter=`brightness(${1+.9*q})`})}
+ // backgrounds
+ const g=S(5,10.5,t)||S(17.9,21,t);show($('#bgG'),g);if(g)$('#ros').style.transform=`rotate(${t*6}deg) scale(${1+.1*Math.sin(t)})`;
+ const cA=S(10,18.4,t);show($('#bgC'),cA);if(cA){const r=P(t,9.95,.55,E.io)*1300,o=P(t,17.95,.45,E.io);$('#bgC').style.clipPath=t<10.7?`circle(${r*(WIDE?1.35:1)}px at ${WIDE?'1330px 560px':'540px 1150px'})`:`inset(0 0 ${o*100}% 0)`}
+ $('#bgG').style.zIndex=0;
+ // phone
+ const ph=S(5,21,t);show($('#pw'),ph);$('#pw').style.zIndex=4;$('#back').style.zIndex=2;$('#orbs').style.zIndex=2;$('#bgC').style.zIndex=1;$('#front').style.zIndex=5;
+ for(const i of ['#clin','#offer','#end'])$(i).style.zIndex=6;$('#txt').style.zIndex=7;$('#grain').style.zIndex=8;$('#flash').style.zIndex=9;
+ if(ph){let x=0,y=0,s=1,rx=0,ry=0,rz=0,o=1;
+  const fl=Math.sin(t*1.6);
+  // arrive
+  const ar=P(t,5.35,.55);$('#ph .bz').style.opacity=ar;
+  // 6.0 flip into site
+  const fp=P(t,6,.9,E.oo);if(t>=6){ry=L(-200,0,fp)+ -14*Math.sin(cl((t-6.3)/3.7)*Math.PI);rx=5*Math.sin(cl((t-6)/4)*Math.PI);s=1+.06*Math.sin(cl((t-6)/.5)*Math.PI);y=fl*8}
+  // quiz
+  const q=P(t,10,.6,E.io);if(t>=10){y=L(y,20,q)+fl*5*q;ry=L(ry,9-18*cl((t-10)/4),q);rx*=1-q;s=L(s,1.02,q);for(const a of taps.slice(0,3))s-=.03*Math.sin(cl((t-a.t)/.22)*Math.PI);}
+  if(t>=12.4){const z=P(t,12.4,.5,E.io)*(1-P(t,13.65,.4,E.io));s*=1+.1*z;y+=40*z}
+  // box
+  if(t>=14){const b=P(t,13.95,.5,E.io);ry=L(ry,0,b);rx=8*b;s=L(s,.96,b);y=L(y,20,b)+fl*5;for(const a of taps.slice(3))s-=.03*Math.sin(cl((t-a.t)/.2)*Math.PI);const u=P(t,16.3,.55,E.io);y+=u*1700;rz=u*10}
+  // library
+  if(t>=17.9){const k=P(t,17.95,.75,E.oo);x=0;y=L(1700,30,k)+fl*6;rz=L(-10,0,k);rx=4;ry=L(-16,10,cl((t-18)/3));s=.94;const u=P(t,20.6,.4,E.i);y-=u*1900}
+  $('#ph').style.transform=`translate3d(${x}px,${y}px,0) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg) scale(${s})`;
+  const back=Math.cos(ry*Math.PI/180)<0;$('#scr').style.visibility=(t<6||back)?'hidden':'visible';
+  // pages
+  const pgOn={};const set=(k,yy=0,xx=0)=>{pgOn[k]=1;pg[k].style.transform=`translate(${xx}px,${-yy*K}px)`};
+  const slide=(a,b,at)=>{const k=P(t,at,.35,E.io);if(k<1)set(a[0],a[1],-560*k);if(k>0)set(b[0],b[1],560*(1-k))};
+  if(t<10.1)set('home',L(0,640,P(t,7.3,2.4,E.io)));
+  else if(t<11.3)set('quiz0');else if(t<11.8)slide(['quiz0',0],['quiz1',0],11.15);else if(t<12.25)slide(['quiz1',0],['quiz2',0],11.65);
+  if(t>=11.5&&t<11.8){}
+  if(S(12.15,14.05,t))slide(['quiz2',0],['quizres',L(95,430,P(t,12.75,1.0,E.io))],12.2);
+  if(S(12.1,12.2,t))set('quiz2');
+  if(S(14.05,14.6,t))set('box0');if(S(14.6,15.1,t))set('box0b');
+  if(S(15.1,15.5,t)){const k=P(t,15.18,.3,E.io);if(k<1)set('box1b',560*k/K*1);if(k>0)set('box2a',-800*(1-k))}
+  if(S(15.5,15.6,t))set('box2a');if(S(15.6,16.1,t))set('box2b');if(S(16.1,17.9,t))set('box3b');
+  if(t>=17.9)set('herb',L(215,1500,P(t,18.4,2.4,E.io)));
+  for(const k in pg)show(pg[k],pgOn[k]&&!back&&t>=6);
+  show($('#stat'),t>=6&&!back);show($('#isl'),t>=6&&!back);
+  const gk=cl((t-6.5)/.8);show($('#gl'),S(6.5,7.3,t));$('#gl').style.transform=`translateX(${L(-700,700,gk)}px)`;
+  for(const a of taps){const d=t-a.t,on=S(-.22,.3,d)&&!back;show(a.n,on);if(on){const p=d<0?L(1.5,.8,E.i(cl((d+.22)/.22))):L(.8,1.9,E.o(cl(d/.3)));a.n.style.transform=`scale(${p})`;a.n.style.opacity=d<0?cl((d+.22)/.1):1-cl(d/.3)}}
+ }
+ // hero packs burst
+ for(const p of heroPk){const a=6.08+p.i*.06,on=S(a,10.3,t);show(p.n,on);if(on){const k=E.s((t-a)/1.0),u=P(t,9.8,.4,E.i);T(p.n,p.x*k*(1+u*(WIDE?.1:1.2)),L(180,p.y,k)+Math.sin(t*1.7+p.i*1.3)*12+u*(WIDE?1700:300),L(.2,1,cl(k,0,1.15)),p.r*k+Math.sin(t*1.2+p.i)*1.6)}}
+ // quiz numbers
+ nums.forEach((n,i)=>{const a=11+i*.5,on=S(a,13.9,t);show(n,on);if(on){const u=P(t,13.6,.3,E.i);T(n,0,0,E.s((t-a)/.7)*(1-u),(i==1?8:-8))}});
+ // box packs: leap from phone to corners, then gather
+ const cor=[[-330,-190,-12],[335,-180,11],[330,380,13],[-335,390,-11]],fan=[[-300,170,-13],[-105,110,-4],[105,110,4],[300,170,13]];
+ for(const p of boxPk){const a=14.55+p.i*.5,on=S(a,18.3,t);show(p.n,on);if(on){const k=E.s((t-a)/.75),m=P(t,16.35+p.i*.05,.55,E.b),u=P(t,17.85,.4,E.i);const c=cor[p.i],f=fan[p.i];
+  const arc=-Math.sin(cl((t-a)/.4)*Math.PI)*130;
+  let x=L(p.x,c[0],k),y=L(p.y,c[1],k)+arc,s=L(.28,.8,k),r=c[2]*k;
+  const hit=Math.sin(cl((t-17)/.25)*Math.PI)*.04;
+  T(p.n,L(x,f[0],m)-u*0,L(y,f[1],m)+Math.sin(t*2+p.i)*6-u*1900,L(s,1.02,m)-hit,L(r,f[2],m))}}
+ {const on=S(16.95,18.3,t);show(seal,on);if(on){const k=P(t,16.95,.16,E.i),u=P(t,17.85,.4,E.i);T(seal,0,-u*1900,L(2.6,1,k)+(t>17.11?.05*Math.exp(-(t-17.11)*9)*Math.cos((t-17.11)*40):0),L(-30,-12,k),cl((t-16.95)/.08))}}
+ // orbs
+ for(const p of orbs){const a=18.15+p.d,on=S(a,21,t);show(p.n,on);if(on){const k=E.s((t-a)/.9),u=P(t,20.55,.45,E.i);T(p.n,p.x*k,Math.sin(t*1.5+p.d*9)*14-(t-18)*26-u*1900,cl(k,0,1.2),Math.sin(t+p.d*7)*3)}}
+ // clinics
+ {const on=S(20.8,24.05,t);show($('#clin'),on);if(on){const w=P(t,20.8,.3,E.io);$('#clin').style.clipPath=`inset(${(1-w)*100}% 0 0 0)`;show($('#yl'),t>=22.5);show($('#tp'),t<22.8);$('#tp').style.transform=`scale(${1.12-(t-20.8)*.035})`;const k=P(t,22.5,.3,E.io);$('#yl').style.transform=`translateX(${(1-k)*VW*1.1}px) scale(${1.02+(t-22.5)*.04})`}}
+ // offer
+ {const on=S(24,28.1,t);show($('#offer'),on);if(on){const w=P(t,24,.35,E.io);$('#offer').style.clipPath=`circle(${w*1500}px at ${VW/2}px ${VH/2}px)`;
+  T(of.rb,0,0,E.s((t-24.1)/.7));T(of.a,0,(1-P(t,24.25,.4))*60,1,0,P(t,24.25,.3));T(of.b,0,0,L(1.9,1,P(t,24.5,.2,E.i))+(t>24.7?.03*Math.exp(-(t-24.7)*9)*Math.cos((t-24.7)*38):0),0,cl((t-24.5)/.08));T(of.e,0,(1-P(t,24.9,.4))*40,1,0,P(t,24.9,.4));
+  T(of.t,0,(1-E.s((t-25)/.9))*500,1,0,cl((t-25)/.15));T(of.f,0,0,1,0,P(t,26.2,.4));
+  const c='WELCOME30',n=Math.floor(cl((t-25.5)/.09,0,9));$('#code').innerHTML=[...c].map((x,i)=>`<span style="opacity:${i<n?1:0};${i>6?'color:#A5262B':''}">${x}</span>`).join('');
+  for(const p of offPk){const k=E.s((t-25.2-Math.abs(p.i-2)*.1)/1);T(p.n,p.x*k*(WIDE?.88:1),L(1500,(WIDE?700:640)+Math.abs(p.i-2)*26,k)+Math.sin(t*1.8+p.i)*7,1,p.r*k)}}}
+ // end
+ {const on=t>=27.9;show($('#end'),on);if(on){const w=P(t,27.9,.35,E.io);$('#end').style.clipPath=`circle(${w*1600}px at ${VW/2}px ${WIDE?380:650}px)`;
+  const k=E.s((t-28)/1.1);T(en.r,0,Math.sin(t*1.5)*5,Math.max(0,k)*(1+(t-28)*.012),L(-120,0,P(t,28,1.1,E.oo)));T(en.glow,0,0,.8+.15*Math.sin(t*2),0,P(t,28.1,.8));
+  T(en.l,0,(1-P(t,28.5,.6,E.oo))*80,1,0,P(t,28.5,.4));T(en.u,0,0,Math.max(0,E.s((t-29)/.8))*(1+.02*Math.sin((t-29.5)*Math.PI*2)*(t>29.5?1:0)));T(en.s,0,(1-P(t,29.5,.5))*40,1,0,P(t,29.5,.4));T(en.d,0,0,1,0,P(t,30,.5))}}
+ // dust
+ ctx.clearRect(0,0,VW,VH);const da=S(5.2,10,t)||S(18.3,20.8,t)||t>24.3?1:0;if(da)for(const d of dust){const y=((d.y-t*d.v)%VH+VH)%VH;ctx.globalAlpha=(.25+.25*Math.sin(t*2+d.p));ctx.fillStyle='#F2D8A0';ctx.beginPath();ctx.arc(d.x+Math.sin(t+d.p)*16,y,d.r,0,7);ctx.fill()}
+ // flashes
+ let f=0;for(const [a,v] of [[4,.5],[6,.85],[17.1,.35],[24.7,.3],[28,.35]])if(t>=a)f=Math.max(f,v*Math.exp(-(t-a)*9));$('#flash').style.opacity=f<.01?0:f;
+};
+window.ready=(async()=>{const all=document.body.innerText+'WELCOME30';await Promise.all(['700 40px "LXGW WenKai TC"','500 40px Lora','700 40px Lora','italic 500 40px Lora','700 40px Inter','600 40px Inter','400 40px Inter','500 30px "Noto Sans TC"'].map(f=>document.fonts.load(f,all)));
+ const urls=[...document.querySelectorAll('[style*="url("]')].map(n=>n.style.backgroundImage.slice(5,-2));
+ await Promise.all([...document.images].map(i=>i.decode().catch(()=>console.log('bad',i.src))).concat(urls.map(u=>{const i=new Image();i.src=u;return i.decode().catch(()=>console.log('bad',u))})));render(0);return [...new Set([...document.fonts].filter(f=>f.status=='loaded').map(f=>f.family))].join()})();
+</script></body></html>
