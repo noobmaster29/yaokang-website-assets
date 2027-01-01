@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yaokang • V3.1 implementation review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3ec;color:#213d31;font:16px/1.55 system-ui,"Microsoft JhengHei",sans-serif}
+main,header>div{max-width:1090px;margin:auto;padding:28px 5%}header{background:#163c2d;color:#f9f4e7}header>div{padding-top:42px;padding-bottom:42px}h1,h2,h3,p{margin:0 0 14px}h1,h2{font:normal clamp(28px,4.8vw,50px)/1.1 Georgia,serif;letter-spacing:-.02em}h2{font-size:34px}h3{font-size:17px}
+header p{max-width:750px;color:#e8e3d4}small,.k{font:700 12px/1.5 system-ui;letter-spacing:1.8px;text-transform:uppercase;display:block;margin-bottom:12px;color:#87632c}header small{color:#efd497}
+nav,.row{display:flex;flex-wrap:wrap;gap:9px}a{color:inherit}nav a{color:#fae3ae;text-decoration:none;margin-right:15px;border-bottom:1px solid}
+article{padding:28px 0 38px;border-bottom:1px solid #dad3c4}section{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.top{display:grid;grid-template-columns:minmax(240px,300px) 1fr;align-items:start;gap:32px}video,img{display:block;width:100%;border-radius:14px}video{aspect-ratio:390/694;background:#244535}
+button{font:inherit;border-radius:10px;border:1px solid #c4cabe;background:#fffdf9;cursor:pointer;color:inherit;padding:8px 15px}
+button[aria-pressed=true]{background:#214c38;color:white;border-color:#214c38}button:hover{box-shadow:0 0 0 2px #bc9550}#beats{display:grid;gap:9px}#beats button{display:grid;grid-template-columns:72px 1fr;gap:12px;text-align:left;align-items:start;padding:13px}
+b{font-weight:650}.hint{font-size:14px;color:#546b5e;margin:13px 0}#note{background:#ece3cd;padding:17px 20px;border-radius:10px;margin:14px 0 20px}figcaption{font-size:14px;font-weight:700;margin-bottom:10px}figure{margin:0}
+.copy{background:white;border:1px solid #dedacd;border-radius:14px;padding:20px;overflow-wrap:anywhere}pre{white-space:pre-wrap;font:inherit;margin:4px 0 0;line-height:1.65}footer{padding:30px 0;font-size:14px}
+@media(max-width:730px){.top,section{grid-template-columns:1fr;gap:15px}video{max-width:265px;margin:auto}#beats button{grid-template-columns:60px 1fr;font-size:14px}button{font-size:14px;padding:7px 11px}.top{gap:18px}h2{font-size:28px}article{padding:28px 0}main{padding-top:7px}}
+input{max-width:100%;padding:8px 0}figure{min-width:0;overflow-wrap:anywhere}
+</style></head>
+<body><header><div><small>Yaokang Health &nbsp; / &nbsp; launch review &nbsp; / &nbsp; b1fe231</small><h1>Lead with the Reel.</h1>
+<p>The quiz delivers a real answer and the viewer sees what that answer costs. Give the cabinet headline a clear background and correct the pickup promise before launch.</p><nav><a href="#film">Reel</a><a href="#design">Compare slides</a><a href="#threads">Threads copy</a></nav></div></header>
+<main><article id="film"><small>01 &nbsp; / &nbsp; Film · 22 s</small><h2>What a phone viewer sees</h2><p>Select a timestamp to pause the original phone preview at that moment. Press play to hear the standard mix.</p>
+<div class="top"><video id="player" controls playsinline preload="metadata" aria-label="Yaokang V3 phone preview" src="../release/yaokang_v3_phone_preview_390x694.mp4"></video>
+<div><div id="beats"></div><p class="hint">The 390 × 694 preview is shown without social overlays. The full-size master and dry alternative have identical visuals. My pick is the slightly warmer standard mix.</p></div></div></article>
+<article id="design"><small>02 &nbsp; / &nbsp; Static post</small><h2>Two sets, one campaign</h2><p>Use the cleaner 3:4 design as the reference for the approved 4:5 feed post. The biggest difference is on slide 4.</p>
+<p class="hint">Optional comparison from your social checkout. Select slide_1.jpg through slide_5.jpg from the campaign folder, then the five JPGs in v3-carousel. Images stay on this device. The notes work without these files.</p>
+<label for="files"><b>Choose local slides</b></label> <input id="files" type="file" accept="image/jpeg" multiple>
+<p class="hint" id="status" aria-live="polite">0 of 10 images selected</p>
+<div class="row" id="slides"></div><p id="note" aria-live="polite"></p><section><figure><figcaption>4:5 · Selected in IG/FB tracker</figcaption><img id="a" alt="IG and Facebook carousel"></figure><figure><figcaption>3:4 · Alternative design</figcaption><img id="b" alt="V3 carousel"></figure></section></article>
+<article id="threads"><small>03 &nbsp; / &nbsp; Threads</small><h2>Give people an easy question.</h2><p>Pair one real shop photo with the first post. The second post gives the answer a shopper needs, including the tracked link and offer conditions.</p>
+<section lang="zh-HK"><div class="copy"><small>1/2 &nbsp; · &nbsp; Main post</small><pre>放工返到屋企，你仲有冇心機開火煲湯？😂
+
+有時想慢慢煲，有時真係淨係想加熱水，沖杯茶就算。
+
+耀康新網店開咗喇。入面有個 20 秒小測驗，其中一題就係問你平時鍾意點樣飲。撳 3 下，就有個茶湯配搭畀你參考。
+
+今晚你係沖茶派，定煲湯派？🍵</pre></div><div class="copy"><small>2/2 &nbsp; · &nbsp; First reply</small><pre>想試吓會配到邊款？👇
+https://yaokanghealth.com/zh/pages/wellness-quiz?utm_source=threads&amp;utm_medium=social&amp;utm_campaign=website_v2_launch
+
+首次網購滿 HK$180，用 WELCOME30 減 HK$30。元氣提神明目花茶套裝（40 包）就由 HK$180 減到 HK$150。喺購物車撳「使用」，呢款套裝仲享香港順豐免運。
+
+元朗門市免費自取。迎新碼唔可以同自選養生盒 9 折一齊用，禮品卡除外。</pre></div></section>
+<p class="hint">The queue and calendar use the same slot for different Threads ideas. Reconcile the plan before scheduling.</p></article>
+<footer>Original review assets from <a href="https://github.com/noobmaster29/yaokang-social-main/commit/b1fe231a98b1feb914f55ffa4c9e287cfbcde878">b1fe231</a> · <a href="https://yaokanghealth.com/zh/policies/shipping-policy">Shipping terms</a> · <a href="https://yaokanghealth.com/zh/pages/wellness-quiz">Wellness quiz</a></footer></main>
+<script>
+const beats=[[0,'Keep the opening. The question is visible before the first cut.'],[2.8,'Fix the cabinet. Pale headline text sits over the herbs and drawer labels. Add a dark green backing under both lines.'],[3.2,'The text reads clearly here, but the next scene arrives at 3.5 s. Give it this contrast for at least a full second.'],[7.7,'Keep the result. The taps lead to a specific HK$180 set that returns at 16 s.'],[11.5,'Keep 4/4. Use the second 9 折 message to say 毋須優惠碼 instead.'],[12.25,'Keep the four quick stops in the owner’s master. A two-card test would give the English names longer on screen.'],[15,'Correct pickup wording. The video says 元朗門市免費自取. Match it on the feed slide and in both languages.'],[17.2,'The quiz set returns and the HK$150 welcome price is clear. Keep the box discount separate.'],[18,'Keep this four-second hold. The code, destination and exclusions stay visible together.']];
+const captions=['Preserve the full hero photo from the 3:4 version. The 4:5 design repeats the launch announcement and swipe cue. Keep the question, one launch line and one cue.','Best demonstration. Keep the side-by-side quiz and result. Adjust the phone crops to clear the header and bottom button.','The mix of three teas and one soup makes the idea concrete. Replace a repeated 9 折 label with the non-stacking rule.','Correct the 4:5 pickup line to 元朗門市免費自取. The 3:4 panel gets it right. Keep the four photos and save the red teaser for a later post.','Prefer the 3:4 close. Remove the seasonal deadline. For the curated-set shipping exception, direct people to tap 使用 in the cart.'];
+const names = ['slide_1','slide_2','slide_3','slide_4','slide_5','slide_01_hook','slide_02_quiz','slide_03_box','slide_04_herbs','slide_05_offer'].map(name=>name+'.jpg');
+const photos=Array(10).fill('');
+let active=3;
+const byId=id=>document.getElementById(id);
+function pick(root,n){[...byId(root).children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n?'true':'false'))}
+beats.forEach(([t,label],i)=>{const btn=document.createElement('button');btn.innerHTML='<b>'+t.toFixed(1)+' s</b><span>'+label+'</span>';btn.onclick=()=>{const p=byId('player');p.pause();p.currentTime=t+.005;pick('beats',i)};byId('beats').appendChild(btn)});
+function slide(n){
+  active=n;
+  pick('slides',n);
+  byId('note').textContent=captions[n];
+  for (const [id,i] of [['a',n],['b',n+5]]){
+    const img=byId(id);
+    const label=img.previousElementSibling;
+    label.textContent=(i<5?'4:5 · ':'3:4 · ')+names[i]+(photos[i]?'':' (select to preview)');
+    img.style.display=photos[i]?'block':'none';
+    if(photos[i]) img.src=photos[i]; else img.removeAttribute('src');
+  }
+}
+byId('files').addEventListener('change',e=>{
+  for(const file of e.target.files){
+    const i=names.indexOf(file.name.toLowerCase());
+    if(i<0 || file.type!=='image/jpeg')continue;
+    if(photos[i])URL.revokeObjectURL(photos[i]);
+    photos[i]=URL.createObjectURL(file);
+  }
+  byId('status').textContent=photos.filter(Boolean).length+' of 10 images selected';
+  e.target.value='';
+  slide(active);
+});
+['1 · Hook','2 · Quiz','3 · Box','4 · Herbs','5 · Offer'].forEach((x,i)=>{const btn=document.createElement('button');btn.textContent=x;btn.onclick=()=>slide(i);byId('slides').appendChild(btn)});
+slide(3);
+const p=byId('player');p.addEventListener('play',()=>pick('beats',-1));function start(){p.currentTime=2.805;pick('beats',1)}if(p.readyState>0)start();else p.addEventListener('loadedmetadata',start,{once:true});
+</script></body></html>

@@ -1,5 +1,7 @@
 # Gemini • Yaokang launch film V3
 
+**Current edit brief** · [Gemini V3.1 handoff](v3.1/README.md) includes the V3 review, priority fixes, ready-to-use captions and a local comparison viewer.
+
 **Use Gemini's editable Hype V2 as the production master.** Duplicate it as V3. Preserve the camera, typography, rosette, phone, pack animation, herb carousel and interface sounds. Borrow Café's shopper question, herb cabinet, real quiz progression, local shop and coupon design. Finish with one memorable action, visiting **yaokanghealth.com/zh**.
 
 **Deliver one 22-second, 1080 × 1920, 30 fps film for Hong Kong mobile viewers.** The timings are editorial recommendations. Keep V2 and the Café originals intact. Work in the existing Hype toolchain. This folder contains edit instructions and data. Gemini's project stays local.

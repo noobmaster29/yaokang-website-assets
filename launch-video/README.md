@@ -1,5 +1,7 @@
 # Website launch video (32 seconds)
 
+**Current edit brief** · [Gemini V3.1 handoff](gemini-v3/v3.1/README.md) includes the V3 review, priority fixes, ready-to-use captions and a local comparison viewer.
+
 Work in progress, not posted yet. The music may still change.
 
 - launch-wide-B-cafe.mp4: 1920x1080 for YouTube, café music (current pick)

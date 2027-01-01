@@ -1,0 +1,102 @@
+{
+  "version": "3.1",
+  "locale": "zh-HK",
+  "instructions": "Proposed editorial input. Preserve other fields and the existing post ID. Choose the matching platform and format. English Threads text is for owner review.",
+  "links": {
+    "store": "https://yaokanghealth.com/zh",
+    "quiz": "https://yaokanghealth.com/zh/pages/wellness-quiz",
+    "product": "https://yaokanghealth.com/zh/products/daily-focus-vitality-recovery-tea-set",
+    "shipping": "https://yaokanghealth.com/zh/policies/shipping-policy"
+  },
+  "shared": {
+    "pickup_zh": "元朗門市免費自取",
+    "pickup_en": "Free pickup at our Yuen Long shop.",
+    "shipping_zh": "香港順豐折後滿 HK$180 免運，未滿收 HK$30。精選套裝於購物車按「使用」套用 WELCOME30 後仍享免運。元朗門市免費自取。",
+    "shipping_en": "Free SF delivery in Hong Kong from HK$180 after discounts. Otherwise, delivery is HK$30. Curated sets still ship free when you tap Apply for WELCOME30 in your cart. Free pickup in Yuen Long.",
+    "terms_zh": "WELCOME30 不可與自選養生盒 9 折同用，禮品卡除外。",
+    "terms_en": "WELCOME30 cannot be combined with the Build Your Box discount. Gift cards excluded."
+  },
+  "reel": {
+    "cabinet": [
+      "成個藥材櫃，",
+      "放入你手機。"
+    ],
+    "launch": [
+      "耀康全新網店，",
+      "正式上線！"
+    ],
+    "box_chip_optional": "毋須優惠碼",
+    "set_title_optional": "精選花茶套裝・40 包",
+    "pickup": "元朗門市免費自取",
+    "close_keep": [
+      "首次網購，滿 HK$180",
+      "即減 HK$30",
+      "WELCOME30",
+      "即上 yaokanghealth.com/zh",
+      "不可與自選養生盒 9 折同用",
+      "禮品卡除外"
+    ]
+  },
+  "feed_slides": [
+    {
+      "slide": 1,
+      "headline": "咁多藥材，點揀好？",
+      "subhead": "耀康全新網店，正式上線！",
+      "footer": "成個藥材櫃放入你手機",
+      "cue": "下一張睇 20 秒小測驗 →",
+      "optional_offer": "首單滿 HK$180 減 HK$30"
+    },
+    {
+      "slide": 2,
+      "headline": "3 下點選，20 秒搵到啱你嘅茶",
+      "english": "Find your tea or soup in 3 taps.",
+      "footer": "即時配對茶湯組合，唔使自己慢慢估"
+    },
+    {
+      "slide": 3,
+      "headline": "自由配搭 4 包，自動享 9 折",
+      "footer": "指定茶包、養生湯包任你配搭，毋須優惠碼",
+      "qualifier": "不可與 WELCOME30 同用"
+    },
+    {
+      "slide": 4,
+      "headline": "25 款本草，逐味睇清楚",
+      "ingredients": [
+        "菊花",
+        "玫瑰花",
+        "廣陳皮",
+        "虎乳靈芝"
+      ],
+      "shop": [
+        "香港順豐直送",
+        "元朗門市免費自取"
+      ]
+    },
+    {
+      "slide": 5,
+      "product": "元氣提神明目花茶套裝（40 包）",
+      "set_price": "HK$180",
+      "first_order": "首單 HK$150",
+      "offer": "首次網購滿 HK$180 即減 HK$30",
+      "coupon_cue": "購物車按「使用」 · TAP APPLY IN CART",
+      "coupon": "WELCOME30",
+      "action": "即上 yaokanghealth.com/zh",
+      "terms": "不可與自選養生盒 9 折同用，禮品卡除外",
+      "delivery": "折後滿 HK$180 香港順豐免運，精選套裝按「使用」仍享免運"
+    }
+  ],
+  "instagram": {
+    "reel": "咁多藥材，點揀好？🌿\n\n耀康全新網店上線喇！撳 3 下，20 秒睇吓邊款花茶或者養生湯包啱你。\n\n片入面嘅元氣提神明目花茶套裝有 40 包，首次網購用 WELCOME30，由 HK$180 減到 HK$150。喺購物車撳「使用」，呢款套裝仲享香港順豐免運。\n\n想知你會配到邊款？去個人檔案嘅連結試吓 🍵\n\n首次網購滿 HK$180 減 HK$30，優惠碼不可與自選養生盒 9 折同用，禮品卡除外。元朗門市免費自取。",
+    "carousel": "咁多藥材，點揀好？🌿\n\n耀康新網店開咗喇。向左掃，睇吓點樣由一個問題，揀到一款啱你嘅茶。\n\n第 2 張｜撳 3 下，20 秒睇到你嘅茶湯配搭。\n第 3 張｜想自己揀？指定茶包、養生湯包可以混搭，揀滿 4 包自動享 9 折。\n第 4 張｜25 款本草有相有名，下次見到就識認。\n第 5 張｜首次網購滿 HK$180，用 WELCOME30 減 HK$30。元氣提神明目花茶套裝（40 包）首單 HK$150。\n\n去個人檔案嘅連結試做小測驗 🍵\n\n香港順豐折後滿 HK$180 免運，未滿收 HK$30。精選套裝喺購物車撳「使用」套用 WELCOME30 後仍享免運。元朗門市免費自取。迎新碼不可與自選養生盒 9 折同用，禮品卡除外。"
+  },
+  "facebook": {
+    "reel": "咁多藥材，點揀好？🌿\n\n耀康全新網店上線喇！撳 3 下，20 秒睇吓邊款花茶或者養生湯包啱你。\n\n片入面嘅元氣提神明目花茶套裝有 40 包，首次網購用 WELCOME30，由 HK$180 減到 HK$150。喺購物車撳「使用」，呢款套裝仲享香港順豐免運。\n\n即刻試做 20 秒小測驗 👉 https://yaokanghealth.com/zh/pages/wellness-quiz\n\n首次網購滿 HK$180 減 HK$30，優惠碼不可與自選養生盒 9 折同用，禮品卡除外。元朗門市免費自取。",
+    "carousel": "咁多藥材，點揀好？🌿\n\n耀康新網店開咗喇。向左掃，睇吓點樣由一個問題，揀到一款啱你嘅茶。\n\n第 2 張｜撳 3 下，20 秒睇到你嘅茶湯配搭。\n第 3 張｜想自己揀？指定茶包、養生湯包可以混搭，揀滿 4 包自動享 9 折。\n第 4 張｜25 款本草有相有名，下次見到就識認。\n第 5 張｜首次網購滿 HK$180，用 WELCOME30 減 HK$30。元氣提神明目花茶套裝（40 包）首單 HK$150。\n\n即刻試做 20 秒小測驗 👉 https://yaokanghealth.com/zh/pages/wellness-quiz\n\n香港順豐折後滿 HK$180 免運，未滿收 HK$30。精選套裝喺購物車撳「使用」套用 WELCOME30 後仍享免運。元朗門市免費自取。迎新碼不可與自選養生盒 9 折同用，禮品卡除外。"
+  },
+  "threads": {
+    "text": "放工返到屋企，你仲有冇心機開火煲湯？😂\n\n有時想慢慢煲，有時真係淨係想加熱水，沖杯茶就算。\n\n耀康新網店開咗喇。入面有個 20 秒小測驗，其中一題就係問你平時鍾意點樣飲。撳 3 下，就有個茶湯配搭畀你參考。\n\n今晚你係沖茶派，定煲湯派？🍵",
+    "reply": "想試吓會配到邊款？👇\nhttps://yaokanghealth.com/zh/pages/wellness-quiz?utm_source=threads&utm_medium=social&utm_campaign=website_v2_launch\n\n首次網購滿 HK$180，用 WELCOME30 減 HK$30。元氣提神明目花茶套裝（40 包）就由 HK$180 減到 HK$150。喺購物車撳「使用」，呢款套裝仲享香港順豐免運。\n\n元朗門市免費自取。迎新碼唔可以同自選養生盒 9 折一齊用，禮品卡除外。",
+    "text_en": "After work, do you still feel like putting a pot of soup on the stove? Some evenings are for a slow simmer. Others are for a cup of tea and a kettle. Our new online shop has a 20-second quiz that asks how you like to prepare your drink. Three taps and you have a suggestion. Tea or soup tonight?",
+    "reply_en": "Try the quiz https://yaokanghealth.com/zh/pages/wellness-quiz?utm_source=threads&utm_medium=social&utm_campaign=website_v2_launch\n\nGet HK$30 off your first online order of HK$180 or more with WELCOME30. The 40-bag tea set goes from HK$180 to HK$150. Tap Apply in the cart to keep free Hong Kong SF delivery on this set. Free pickup in Yuen Long. Cannot be combined with the Build Your Box discount. Gift cards excluded."
+  }
+}
