@@ -7,3 +7,7 @@ Work in progress, not posted yet. The music may still change.
 - *-no-music-effects-only.mp4: sound effects only, for adding a licensed track
 - thumbnail.jpg (wide) and cover.jpg (vertical)
 - source/: animation, music scripts and images. Other music options are source/v/tea.wav, drum.wav and music.wav. Render steps are in source/README.md.
+
+## Hype V3 production handoff
+
+[Gemini's edit plan, timed copy, review and checks](gemini-v3/README.md) use the editable Hype V2 project alongside these Café sources. The 32-second films here remain the Café references.

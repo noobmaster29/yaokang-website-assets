@@ -1,0 +1,430 @@
+{
+  "title": "Yaokang • website launch • Hype V3",
+  "locale": "zh-HK",
+  "destination": "https://yaokanghealth.com/zh",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 660,
+    "frame_origin": 0,
+    "end_exclusive": true,
+    "guide_rect_xyxy": [
+      90,
+      240,
+      900,
+      1500
+    ],
+    "audio_hz": 48000
+  },
+  "instructions": "Use the existing editable Hype project locally. Keep V2 intact. Copy arrays are separate Chinese lines. English fields are optional alternatives. Times and cue frames are absolute. See README.md for launch checks.",
+  "reference_only": {
+    "hype": {
+      "file": "yaokang_v2_launch_hype_9x16.mp4",
+      "frames": 540,
+      "sha256": "f18cc7d078ea34705686c6216300c7a13f9c1ceab3a74b2b766896e0e5bc56ad"
+    },
+    "cafe_first_review": {
+      "file": "preview-B-cafe.mp4",
+      "frames": 960,
+      "sha256": "3a8f117322dded454a111692df1f90908c22cd389a3ad54f22144804d5231857"
+    },
+    "cafe_revised": {
+      "file": "preview-vertical-B-cafe.mp4",
+      "frames": 960,
+      "sha256": "9e4e13b6d1a22ab3a84fd1c24348e005590bfd91d9ad3cd0df97cdc9c7def325"
+    },
+    "cafe_repo": {
+      "file": "launch-video/launch-vertical-B-cafe.mp4",
+      "frames": 960,
+      "sha256": "feaffc5aa271fcc1e5d0a813b6f933e709afcd3bb208515332fd08b22d5832f5"
+    }
+  },
+  "cafe_files": {
+    "rose": "m_rose.jpg",
+    "chrys": "m_chrys.jpg",
+    "snow": "m_snow.jpg",
+    "dates": "m_reddate.jpg",
+    "drawers": [
+      "h_aged-tangerine-peel.jpg",
+      "h_astragalus-root.jpg",
+      "h_atractylodes.jpg",
+      "h_chrysanthemum.jpg",
+      "h_dendrobium.jpg",
+      "h_dried-rose-buds.jpg",
+      "h_eucommia-bark.jpg",
+      "h_gastrodia-root.jpg",
+      "h_hawthorn-berry.jpg",
+      "h_honeysuckle-flower.jpg",
+      "h_lily-bulb.jpg",
+      "h_lotus-seeds.jpg",
+      "h_monk-fruit.jpg",
+      "h_snow-fungus.jpg"
+    ],
+    "home": "w_home.jpg",
+    "q1": "w_quiz0.png",
+    "q2": "w_quiz1.png",
+    "q3": "w_quiz2.png",
+    "match": "w_quizres.jpg",
+    "yuen_long": "m_yl.jpg"
+  },
+  "quiz": {
+    "source_viewport_css_px": [
+      390,
+      800
+    ],
+    "image_px": [
+      1170,
+      2400
+    ],
+    "full_result_px": [
+      1170,
+      7800
+    ],
+    "coordinate_space": "Original CSS px before crop or phone transform. Re-measure changed screenshots.",
+    "product": "元氣提神明目花茶套裝（40包）",
+    "path": "/zh/products/daily-focus-vitality-recovery-tea-set",
+    "result_crop_start_css_y": 300
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 60,
+      "zh": [
+        "咁多藥材，",
+        "點揀好？"
+      ],
+      "en_alt": "So many herbs. Where do you start?",
+      "use": [
+        "rose",
+        "chrys",
+        "snow",
+        "dates"
+      ],
+      "base": "Hype opening rhythm, full bleed",
+      "cues": [
+        {
+          "f": 0,
+          "action": "Show rose and the complete question on frame one."
+        },
+        {
+          "f": 15,
+          "action": "Cut to chrysanthemum."
+        },
+        {
+          "f": 30,
+          "action": "Cut to snow fungus."
+        },
+        {
+          "f": 45,
+          "action": "Cut to red dates. Preserve framing into the middle drawer."
+        }
+      ]
+    },
+    {
+      "id": "cabinet",
+      "start": 60,
+      "end": 105,
+      "zh": [
+        "成個藥材櫃，",
+        "放入你手機。"
+      ],
+      "en_alt": "The herb cabinet, in your pocket.",
+      "use": [
+        "dates",
+        "drawers"
+      ],
+      "base": "Café pull-back inside Hype phone",
+      "cues": [
+        {
+          "f": 60,
+          "action": "Pull back from the same red dates to a 3 × 5 grid. Use dates in the centre, fill the rest in file order."
+        },
+        {
+          "f": 84,
+          "action": "Clip to the Hype phone screen. Keep type clear of bezel."
+        },
+        {
+          "f": 96,
+          "action": "Hold the cabinet inside the phone. No white flash."
+        }
+      ]
+    },
+    {
+      "id": "launch",
+      "start": 105,
+      "end": 165,
+      "zh": [
+        "耀康全新官網，",
+        "正式上線！"
+      ],
+      "en_alt": "Our New Website Is Live",
+      "use": [
+        "home"
+      ],
+      "base": "Hype brand reveal and homepage phone",
+      "cues": [
+        {
+          "f": 105,
+          "action": "Match phone position. Reveal the Phase 2.12 /zh home capture, rosette and title together."
+        },
+        {
+          "f": 120,
+          "action": "Ease toward the quiz entry. Hold the title. Omit seasonal announcement bars."
+        }
+      ]
+    },
+    {
+      "id": "quiz",
+      "start": 165,
+      "end": 270,
+      "zh": [
+        "3 下點選，",
+        "20 秒搵到啱你嘅茶"
+      ],
+      "en_alt": "Find your match in 20 seconds.",
+      "use": [
+        "q1",
+        "q2",
+        "q3",
+        "match"
+      ],
+      "base": "Hype phone with Café quiz progression",
+      "cues": [
+        {
+          "f": 165,
+          "action": "Show q1. Align the animated tap layer to the screen."
+        },
+        {
+          "f": 180,
+          "action": "tap",
+          "on": "q1",
+          "xy": [
+            278,
+            605
+          ],
+          "value": "energy",
+          "label": "元氣提神明目",
+          "next": "q2"
+        },
+        {
+          "f": 198,
+          "action": "tap",
+          "on": "q2",
+          "xy": [
+            195,
+            404
+          ],
+          "value": "steep",
+          "label": "熱水快速沖泡",
+          "next": "q3"
+        },
+        {
+          "f": 216,
+          "action": "tap",
+          "on": "q3",
+          "xy": [
+            195,
+            586
+          ],
+          "value": "balanced",
+          "label": "平和／唔肯定",
+          "next": "match"
+        },
+        {
+          "f": 225,
+          "action": "Hold the real recommendation with its title, photo and HK$180 visible through f269. Crop around the result card."
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "start": 270,
+      "end": 360,
+      "zh": [
+        "自由配搭 4 包，",
+        "自動享 9 折"
+      ],
+      "en_alt": "Pick 4 packs. Save 10% automatically.",
+      "use": [],
+      "base": "Hype four-slot animation, separate DIY route",
+      "cues": [
+        {
+          "f": 270,
+          "action": "Reset to empty box. Clear previous UI. Start with the first line only."
+        },
+        {
+          "f": 279,
+          "action": "pack",
+          "counter": "1/4"
+        },
+        {
+          "f": 294,
+          "action": "pack",
+          "counter": "2/4"
+        },
+        {
+          "f": 309,
+          "action": "pack",
+          "counter": "3/4"
+        },
+        {
+          "f": 324,
+          "action": "pack",
+          "counter": "4/4"
+        },
+        {
+          "f": 330,
+          "action": "Reveal the automatic 9 折 badge once. No code."
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "start": 360,
+      "end": 420,
+      "zh": [
+        "25 款本草，",
+        "逐味睇清楚"
+      ],
+      "en_alt": "Explore 25 herbs.",
+      "use": [],
+      "base": "Hype herb carousel",
+      "cues": [
+        {
+          "f": 360,
+          "action": "Centre the chrysanthemum card with adjacent cards peeking."
+        },
+        {
+          "f": 390,
+          "action": "Snap once to rose and hold."
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "start": 420,
+      "end": 480,
+      "zh": [
+        "香港順豐直送",
+        "元朗門市免費自取"
+      ],
+      "en_alt": "SF delivery in HK or free Yuen Long pickup.",
+      "use": [
+        "yuen_long"
+      ],
+      "base": "Full-bleed real shop photograph",
+      "cues": [
+        {
+          "f": 420,
+          "action": "Lift shelf midtones. Use a slow push and local contrast behind the type."
+        }
+      ]
+    },
+    {
+      "id": "set",
+      "start": 480,
+      "end": 540,
+      "zh": [
+        "40 包養生茶，",
+        "首單 HK$150"
+      ],
+      "en_alt": "40 tea bags. HK$150 on your first order.",
+      "use": [
+        "match"
+      ],
+      "base": "Return to the same quiz result. Use a designed price graphic.",
+      "cues": [
+        {
+          "f": 480,
+          "action": "Show the curated set from the match with HK$180. Show line one only."
+        },
+        {
+          "f": 495,
+          "action": "Show WELCOME30 and −HK$30. Only show 使用 on a genuine cart capture."
+        },
+        {
+          "f": 504,
+          "action": "Reveal line two with HK$150 and hold name and pack count. Replace HK$180 with this result."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "start": 540,
+      "end": 660,
+      "zh": [
+        "首次網購，滿 HK$180",
+        "即減 HK$30",
+        "WELCOME30",
+        "即上 yaokanghealth.com/zh",
+        "不可與自選養生盒 9 折同用",
+        "禮品卡除外"
+      ],
+      "use": [],
+      "base": "Hype rosette, green background and Café cream coupon",
+      "cues": [
+        {
+          "f": 540,
+          "action": "All lines visible immediately, unchanged through frame 659. No typing, fade or extra slate."
+        }
+      ]
+    }
+  ],
+  "sound": {
+    "direction": "One cleared instrumental bed with Café warmth. Rebuild Hype interface sounds on the new timing. No narration.",
+    "taps": [
+      180,
+      198,
+      216
+    ],
+    "packs": [
+      279,
+      294,
+      309,
+      324
+    ],
+    "accent": 504,
+    "resolve": 540
+  },
+  "evergreen": {
+    "instructions": "Apply these scene replacements by id if offer terms are unconfirmed. Crop all embedded prices, promotions, discount labels and seasonal bars, including in the phone.",
+    "replace": {
+      "quiz": {
+        "cues_last": "Hold the real recommendation with name and photo. Crop away all prices."
+      },
+      "box": {
+        "zh": [
+          "自選養生盒",
+          "自由配搭 4 包"
+        ],
+        "en_alt": "Build your own box.",
+        "cues_last": "Reveal line two and hold the completed box, with price and offer layers hidden."
+      },
+      "set": {
+        "zh": [
+          "睇吓邊款茶啱你"
+        ],
+        "en_alt": "Which tea suits you?",
+        "cues": [
+          {
+            "f": 480,
+            "action": "Return to the quiz result photo and name, cropped clear of all price and offer text."
+          }
+        ]
+      },
+      "close": {
+        "zh": [
+          "耀康全新官網",
+          "即做 20 秒養生小測驗",
+          "yaokanghealth.com/zh"
+        ],
+        "base": "Hype rosette and forest green end card"
+      }
+    },
+    "sound_accent": null
+  },
+  "cafe_relative_dir": "../source/v/a",
+  "cafe_commit": "aceb88e4597b6c23d9782782f32d3524ed3ac474"
+}
