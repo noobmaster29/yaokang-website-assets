@@ -1,6 +1,6 @@
 {
-  "uploadedAt": "2026-12-30T05:52:52.622Z",
-  "count": 21,
+  "uploadedAt": "2027-01-02T17:14:40.737Z",
+  "count": 30,
   "herbs": [
     {
       "slug": "tiger-milk-mushroom",
@@ -211,6 +211,96 @@
       "shopifyFileId": "gid://shopify/MediaImage/39199688687772",
       "shopifyFilename": "yk-herb-deer-tendon.jpg",
       "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-deer-tendon.jpg?v=1798609967"
+    },
+    {
+      "slug": "angelica-root",
+      "file": "angelica-root.jpg",
+      "source": "IMG_2734.jpg",
+      "zh": "當歸",
+      "en": "Angelica Root (Dang Gui)",
+      "shopifyFileId": "gid://shopify/MediaImage/39286744350876",
+      "shopifyFilename": "yk-herb-angelica-root.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-angelica-root.jpg?v=1798909556"
+    },
+    {
+      "slug": "chuanxiong",
+      "file": "chuanxiong.jpg",
+      "source": "IMG_2737.jpg",
+      "zh": "川芎",
+      "en": "Szechuan Lovage (Chuan Xiong)",
+      "shopifyFileId": "gid://shopify/MediaImage/39286749298844",
+      "shopifyFilename": "yk-herb-chuanxiong.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-chuanxiong.jpg?v=1798909558"
+    },
+    {
+      "slug": "apricot-kernel",
+      "file": "apricot-kernel.jpg",
+      "source": "IMG_2739.jpg",
+      "zh": "南杏仁",
+      "en": "Sweet Apricot Kernel (Nan Xing Ren)",
+      "shopifyFileId": "gid://shopify/MediaImage/39286752313500",
+      "shopifyFilename": "yk-herb-apricot-kernel.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-apricot-kernel.jpg?v=1798909559"
+    },
+    {
+      "slug": "red-ginseng",
+      "file": "red-ginseng.jpg",
+      "source": "IMG_2716.jpg",
+      "zh": "紅蔘",
+      "en": "Red Ginseng Slices (Hong Shen)",
+      "shopifyFileId": "gid://shopify/MediaImage/39286756737180",
+      "shopifyFilename": "yk-herb-red-ginseng.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-red-ginseng.jpg?v=1798909562"
+    },
+    {
+      "slug": "glehnia-root",
+      "file": "glehnia-root.jpg",
+      "source": "IMG_2730.jpg",
+      "zh": "北沙參",
+      "en": "Glehnia Root (Bei Sha Shen)",
+      "shopifyFileId": "gid://shopify/MediaImage/39286760636572",
+      "shopifyFilename": "yk-herb-glehnia-root.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-glehnia-root.jpg?v=1798909563"
+    },
+    {
+      "slug": "solomons-seal",
+      "file": "solomons-seal.jpg",
+      "source": "IMG_2744.jpg",
+      "zh": "玉竹",
+      "en": "Solomon's Seal (Yu Zhu)",
+      "shopifyFileId": "gid://shopify/MediaImage/39286765387932",
+      "shopifyFilename": "yk-herb-solomons-seal.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-solomons-seal.jpg?v=1798909565"
+    },
+    {
+      "slug": "notoginseng",
+      "file": "notoginseng.jpg",
+      "source": "IMG_2717.jpg",
+      "zh": "三七",
+      "en": "Notoginseng (San Qi)",
+      "shopifyFileId": "gid://shopify/MediaImage/39286769778844",
+      "shopifyFilename": "yk-herb-notoginseng.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-notoginseng.jpg?v=1798909568"
+    },
+    {
+      "slug": "asian-ginseng",
+      "file": "asian-ginseng.jpg",
+      "source": "IMG_2743.jpg",
+      "zh": "長白山人蔘",
+      "en": "Asian Ginseng (Changbai Ren Shen)",
+      "shopifyFileId": "gid://shopify/MediaImage/39286774890652",
+      "shopifyFilename": "yk-herb-asian-ginseng.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-asian-ginseng.jpg?v=1798909570"
+    },
+    {
+      "slug": "fritillaria",
+      "file": "fritillaria.jpg",
+      "source": "IMG_2748.jpg",
+      "zh": "川貝母",
+      "en": "Fritillaria Bulb (Chuan Bei Mu)",
+      "shopifyFileId": "gid://shopify/MediaImage/39287826677916",
+      "shopifyFilename": "yk-herb-fritillaria.jpg",
+      "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-fritillaria.jpg?v=1798910079"
     }
   ]
 }
