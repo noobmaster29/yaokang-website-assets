@@ -1,5 +1,5 @@
 {
-  "version": "Phase 2.12",
+  "version": "Phase 2.14 (QA Verified)",
   "generatedAt": "2027-01-02T17:38:13.606Z",
   "totalHerbs": 33,
   "macroPhotoCount": 30,
@@ -221,11 +221,6 @@
           "handle": "太子蔘開胃湯",
           "en": "Pseudostellaria Appetite Soup",
           "zh": "太子蔘開胃湯"
-        },
-        {
-          "handle": "健脾益氣湯",
-          "en": "Vitality & Digestive Soup",
-          "zh": "健脾益氣湯"
         }
       ]
     },
@@ -282,8 +277,8 @@
         "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-notoginseng.jpg?v=1798909568",
         "repoPath": "herbs/notoginseng.jpg"
       },
-      "enPreview": "A prized botanical cousin to ginseng that supports smooth circulation and everyday vitality, balancing cooling herbs in fine daily powders.",
-      "zhPreview": "活絡暢行、調和氣機，與花旗蔘及石斛相輔相成，為注重循環與活力人士增添平衡滋養。",
+      "enPreview": "A prized botanical cousin to ginseng with a warm, bittersweet character that balances cooling herbs in fine daily powders.",
+      "zhPreview": "性溫味甘微苦，與花旗蔘及石斛相輔相成，溫涼並濟，為日常沖飲增添平衡滋養。",
       "enFlipFunctional": "Grown in Yunnan's misty highlands, dense knobby notoginseng roots share the Panax family's saponin richness — blended in measured ratios with American ginseng and dendrobium for balanced daily vitality.",
       "enFlipHeritage": "Praised by Li Shizhen in Bencao Gangmu (《本草綱目》) as \"more precious than gold\" (金不換), notoginseng has been cherished for centuries across southern Chinese wellness traditions.",
       "zhFlipFunctional": "三七與人蔘同屬五加科，質地堅實、回甘濃厚。於耀康配方中與西洋蔘、鐵皮石斛精準配比，溫清並濟，適合注重日常暢活保養人士。",
@@ -312,9 +307,9 @@
       },
       "enPreview": "Simmers into a silky, collagen-rich Cantonese broth that supports active joints, legs, and comforting seasonal strength.",
       "zhPreview": "富含天然膠質，慢火細煲後湯汁濃郁醇滑，為活躍人士與長者提供溫潤筋骨滋養。",
-      "enFlipFunctional": "Traditional sun-dried deer tendon softens during slow simmering into a rich, savory broth — paired with eucommia and chuanxiong for active lifestyles, hikers, and comforting winter family pots.",
+      "enFlipFunctional": "Traditional sun-dried deer tendon softens during slow simmering into a rich, savory broth — paired with morinda root and chuanxiong for active lifestyles, hikers, and comforting winter family pots.",
       "enFlipHeritage": "Long celebrated in classical Cantonese nourishing cuisine and documented in Qing-era dietary texts for warming, restorative winter soups.",
-      "zhFlipFunctional": "嚴選天然風乾鹿筋，配搭杜仲與川芎慢煲後膠質豐盈、湯味醇厚而不油膩，適合熱愛運動、久站行山或秋冬進補人士。",
+      "zhFlipFunctional": "嚴選天然風乾鹿筋，配搭巴戟與川芎慢煲後膠質豐盈、湯味醇厚而不油膩，適合熱愛運動、久站行山或秋冬進補人士。",
       "zhFlipHeritage": "承襲廣東傳統名貴滋補湯膳智慧，歷來是秋冬強健體魄、溫潤調養的經典珍品。",
       "products": [
         {
@@ -522,11 +517,6 @@
           "handle": "安神養心湯",
           "en": "Calming Heart-Nourishing Soup",
           "zh": "安神養心湯"
-        },
-        {
-          "handle": "人参石斛鸡汤",
-          "en": "Ginseng & Dendrobium Chicken Soup",
-          "zh": "人蔘石斛雞湯"
         }
       ]
     },
@@ -594,17 +584,17 @@
       "zhName": "合歡花",
       "latin": "Albizia julibrissin",
       "enMeta": "Evening Blossom · Neutral & Floral-Sweet",
-      "zhMeta": "解鬱安神・性平味甘清香",
+      "zhMeta": "舒懷寧神・性平味甘清香",
       "image": {
         "type": "existing",
         "note": "Keep existing Albizia Flower / 合歡花安睡茶 photo currently used on /pages/ingredients until whole-flower macro is shot"
       },
       "enPreview": "Gently unwinds busy thoughts and daily tension with a delicate, silky floral aroma — crafted for calm, caffeine-free evenings.",
-      "zhPreview": "舒懷解鬱、寧神助眠，花香輕柔清雅，讓忙碌一天後的思緒慢慢沉澱放鬆。",
+      "zhPreview": "舒懷寧神，花香輕柔清雅，讓忙碌一天後的思緒慢慢沉澱放鬆。",
       "enFlipFunctional": "Known poetically as the \"Tree of Collective Happiness,\" feathery albizia blossoms steep into a soothing, mildly sweet evening cup that pairs beautifully with rose, lily bulb, and poria.",
-      "enFlipHeritage": "Celebrated in Shennong Bencao Jing (《神農本草經》) and Bencao Gangmu (《本草綱目》) for lightening mood and easing evening restlessness — a signature flower in Practitioner Tsui's calm blends.",
+      "enFlipHeritage": "Albizia is recorded in Shennong Bencao Jing (《神農本草經》) and Bencao Gangmu (《本草綱目》), and its blossom has long symbolised harmony and shared joy in Chinese tradition.",
       "zhFlipFunctional": "合歡花花絲纖細、香氣幽雅柔和，完全不含咖啡因。配搭百合或玫瑰花於傍晚及睡前沖泡，有助釋放日間緊繃感，伴你迎接平靜夜晚。",
-      "zhFlipHeritage": "《神農本草經》及《本草綱目》均載其舒展心情、寧心安神之妙，是徐醫師安睡與寧心系列的核心花材。",
+      "zhFlipHeritage": "合歡於《神農本草經》及《本草綱目》均有記載，其花自古寓意合家歡樂，是傳統晚間花茶的常用花材。",
       "products": [
         {
           "handle": "合歡花安睡茶",
@@ -639,11 +629,6 @@
       "zhFlipFunctional": "乾百合瓣厚潔白、清甜回甘，配搭蓮子、麥冬或合歡花皆相得益彰，特別適合思慮較多、作息晚或天氣乾燥時日常滋潤。",
       "zhFlipHeritage": "《神農本草經》早已收錄，屬經典「藥食同源」食材，自古象徵清潤和諧，深受廣東湯膳與花茶配方喜愛。",
       "products": [
-        {
-          "handle": "合歡花安睡茶",
-          "en": "Albizia Calming Sleep Tea",
-          "zh": "合歡花安睡茶"
-        },
         {
           "handle": "安神養心湯",
           "en": "Calming Heart-Nourishing Soup",
@@ -688,19 +673,9 @@
           "zh": "桑寄生蓮子湯"
         },
         {
-          "handle": "安神養心湯",
-          "en": "Calming Heart-Nourishing Soup",
-          "zh": "安神養心湯"
-        },
-        {
           "handle": "清補涼",
           "en": "Classic Ching Bo Leung Soup",
           "zh": "清補涼"
-        },
-        {
-          "handle": "健脾益氣湯",
-          "en": "Vitality & Digestive Soup",
-          "zh": "健脾益氣湯"
         }
       ]
     },
@@ -819,16 +794,11 @@
       },
       "enPreview": "Gently clears everyday heaviness and humid-weather sluggishness while supporting calm digestion — neutral enough for all four seasons.",
       "zhPreview": "健脾滲濕、平和安神，性質不寒不燥，是香港潮濕季節最百搭的日常祛濕草本。",
-      "enFlipFunctional": "Firm, snowy-white poria cubes carry a whisper-light earthiness that harmonizes stronger herbs without altering flavor — forming the steady foundation of Yaokang's dampness, digestive, and sleep formulas.",
+      "enFlipFunctional": "Firm, snowy-white poria cubes carry a whisper-light earthiness that harmonizes stronger herbs without altering flavor — a gentle, steady base in many of Yaokang's digestive and calming formulas.",
       "enFlipHeritage": "Ranked Top-Grade (上品) in Shennong Bencao Jing (《神農本草經》) and extensively detailed in Bencao Gangmu (《本草綱目》), poria is a true \"food-and-medicine\" (藥食同源) cornerstone of Cantonese soups.",
       "zhFlipFunctional": "優質茯苓色澤潔白細膩、氣味清淡微甘，不會掩蓋其他食材本味。常與土茯苓、白朮或蓮子同配，幫助應對香港潮濕天氣帶來的身體沉重感。",
       "zhFlipHeritage": "漢代《神農本草經》列為「上品」，明代《本草綱目》亦詳加收錄，在嶺南湯水文化中屬四季皆宜的「藥食同源」基石。",
       "products": [
-        {
-          "handle": "祛濕茶",
-          "en": "Dampness-Clearing Herbal Tea",
-          "zh": "祛濕茶"
-        },
         {
           "handle": "健脾益氣湯",
           "en": "Vitality & Digestive Soup",
@@ -860,7 +830,7 @@
         "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-smilax-root.jpg?v=1798609917",
         "repoPath": "herbs/smilax-root.jpg"
       },
-      "enPreview": "Helps flush out humid-season heaviness and internal heat, brewing into a clean, grounding Cantonese broth ideal for Hong Kong spring and summer.",
+      "enPreview": "A Cantonese favourite for humid days, brewing into a clean, grounding broth ideal for Hong Kong spring and summer.",
       "zhPreview": "清熱除濕、輕盈爽身，湯味醇厚帶天然淡甜，是香港潮濕春夏最受歡迎的經典湯材。",
       "enFlipFunctional": "Thinly sliced pinkish-tan smilax root brings a clean, comforting woodiness to traditional Lingnan dampness teas and clear-skin soups — balancing muggy weather, rich dining, and late nights.",
       "enFlipHeritage": "Documented in Bencao Gangmu (《本草綱目》) and beloved across Guangdong and Hong Kong households as the signature herb for humid subtropical living.",
@@ -906,11 +876,6 @@
           "zh": "健脾益氣湯"
         },
         {
-          "handle": "祛濕茶",
-          "en": "Dampness-Clearing Herbal Tea",
-          "zh": "祛濕茶"
-        },
-        {
           "handle": "南棗八珍湯",
           "en": "South Jujube Eight-Treasure Soup",
           "zh": "南棗八珍湯"
@@ -939,19 +904,14 @@
       "zhFlipHeritage": "《神農本草經》列為「上品」，更素有「百年陳皮勝黃金」之譽，是廣東食養與茶飲文化的靈魂之一。",
       "products": [
         {
-          "handle": "紅蔘理氣健脾茶",
-          "en": "Red Ginseng Digestive Tea",
-          "zh": "紅蔘理氣健脾茶"
+          "handle": "貝母鱷魚肉湯",
+          "en": "Fritillaria & Crocodile Soup",
+          "zh": "貝母鱷魚肉湯"
         },
         {
-          "handle": "桂花酸梅湯",
-          "en": "Osmanthus & Smoked Plum Brew",
-          "zh": "桂花酸梅湯"
-        },
-        {
-          "handle": "祛濕茶",
-          "en": "Dampness-Clearing Herbal Tea",
-          "zh": "祛濕茶"
+          "handle": "鹿茸八寶養生湯",
+          "en": "Deer Antler Eight-Treasure Soup",
+          "zh": "鹿茸八寶養生湯"
         }
       ]
     },
@@ -973,7 +933,7 @@
       "zhPreview": "酸甜生津、消滯開胃，飯後或夏日冰鎮飲用清爽解膩，喚醒輕盈消化節奏。",
       "enFlipFunctional": "Sun-dried crimson hawthorn rounds infuse with a bright, appetizing berry tang — turning classic Osmanthus & Smoked Plum brew into a crisp, thirst-quenching post-feast favorite.",
       "enFlipHeritage": "Documented in Bencao Gangmu (《本草綱目》) as a classic culinary fruit for rich meats and heavy banquets, remaining a beloved everyday digestive staple across Chinese dining.",
-      "zhFlipFunctional": "山楂切片色澤自然微紅、酸甜開胃。於桂花酸梅湯中配搭烏梅與陳皮同煮，冷熱皆宜，是燒烤火鍋或節日聚餐後的解膩首選。",
+      "zhFlipFunctional": "山楂切片色澤自然微紅、酸甜開胃。於桂花酸梅湯中配搭烏梅與桂花同煮，冷熱皆宜，是燒烤火鍋或節日聚餐後的解膩首選。",
       "zhFlipHeritage": "明代《本草綱目》詳錄其消食化積之特性，自古便是華人餐桌與消暑酸梅湯不可或缺的天然果乾。",
       "products": [
         {
@@ -1038,7 +998,7 @@
       },
       "enPreview": "Nourishes rosy complexion, comforting warmth, and women's everyday vitality with a rich, unmistakable sweet-herbal aroma.",
       "zhPreview": "溫潤補益、養顏潤膚，香氣醇厚回甘，是女士日常維持紅潤好氣色與暖身保養的經典草本。",
-      "enFlipFunctional": "Cream-veined angelica root slices bring velvety warmth and lush fragrance to red-date teas and Eight-Treasure soups — tailored for chilly hands, tired schedules, and radiant daily self-care.",
+      "enFlipFunctional": "Cream-veined angelica root slices bring velvety warmth and lush fragrance to red-date teas and Eight-Treasure soups — tailored for chilly hands, tired schedules, and radiant daily self-care. (Pause during menstruation or when you have a cold.)",
       "enFlipHeritage": "Documented in Shennong Bencao Jing (《神農本草經》) and revered for centuries across Chinese herbal culture as a premier warming nourishment botanical for women.",
       "zhFlipFunctional": "嚴選紋理細密、油潤芳香的當歸片，配搭紅棗與桑椹子或八珍湯料同用，甘香醇和，適合容易面色偏淡、畏寒或注重日常氣色保養的女士（經期及感冒期間暫停飲用）。",
       "zhFlipHeritage": "早於漢代《神農本草經》即有記載，歷代本草推崇其溫潤滋養之效，是傳統女士養顏調養的核心名材。",
@@ -1075,12 +1035,12 @@
         "cdnUrl": "https://cdn.shopify.com/s/files/1/0643/0484/0860/files/yk-herb-chuanxiong.jpg?v=1798909558",
         "repoPath": "herbs/chuanxiong.jpg"
       },
-      "enPreview": "Awakens sluggish circulation and lifts head-and-shoulder heaviness, adding a crisp, invigorating aroma to warming tonic soups.",
-      "zhPreview": "行氣活絡、香氣辛香提神，能令滋補湯水更見通透輕盈，適合配搭當歸或天麻同煲。",
+      "enPreview": "Adds a crisp, lively aroma and gentle warmth to nourishing soups, keeping richer recipes light and fragrant.",
+      "zhPreview": "辛香溫和、香氣濃郁，能令滋補湯水更見通透輕盈，適合配搭當歸或天麻同煲。",
       "enFlipFunctional": "Instantly recognizable by its butterfly-shaped pale cross-section, chuanxiong keeps richer nourishing formulas feeling light and lively — pairing classically with angelica root, gastrodia, and deer tendon.",
-      "enFlipHeritage": "Ranked Top-Grade (上品) in Shennong Bencao Jing (《神農本草經》) and celebrated in classical Four-Substance and Eight-Treasure soup traditions for harmonizing warming herbs.",
+      "enFlipHeritage": "Recorded in Shennong Bencao Jing (《神農本草經》) and used in the classical Four-Substance and Eight-Treasure soup traditions to harmonize warming herbs.",
       "zhFlipFunctional": "川芎切片呈獨特蝴蝶紋理、香氣濃郁通透。與當歸、天麻或鹿筋同煲，既能增添湯水層次感，亦令溫補配方補而不滯、倍感舒暢。",
-      "zhFlipHeritage": "漢代《神農本草經》列為「上品」，在傳統四物湯、八珍湯及廣東天麻魚頭湯中均擔當重要角色。",
+      "zhFlipHeritage": "早於漢代《神農本草經》已有記載，在傳統四物湯、八珍湯及廣東天麻魚頭湯中均擔當重要角色。",
       "products": [
         {
           "handle": "補血聖藥當歸飲",
@@ -1170,11 +1130,6 @@
           "handle": "健脾益氣湯",
           "en": "Vitality & Digestive Soup",
           "zh": "健脾益氣湯"
-        },
-        {
-          "handle": "安神養心湯",
-          "en": "Calming Heart-Nourishing Soup",
-          "zh": "安神養心湯"
         }
       ]
     },
@@ -1208,13 +1163,9 @@
           "handle": "巴戟補腎湯",
           "en": "Morinda & Eucommia Warming Soup",
           "zh": "巴戟補腎湯"
-        },
-        {
-          "handle": "鹿尾巴壯腰補腎湯",
-          "en": "Deer Tail Warming Vitality Soup",
-          "zh": "鹿尾巴壯腰補腎湯"
         }
       ]
     }
-  ]
+  ],
+  "updatedAt": "2027-01-02T18:26:15.255Z"
 }
